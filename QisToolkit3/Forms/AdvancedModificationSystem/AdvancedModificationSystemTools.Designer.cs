@@ -248,6 +248,8 @@
             label_UltimatePerformancePowerPlan = new Label();
             button_UltimatePerformancePowerPlan_Enable = new Button();
             tabPage8 = new TabPage();
+            checkBox_RestorePassWordHashDeleteBackupHash = new CheckBox();
+            label2 = new Label();
             textBox_PassWordHash = new TextBox();
             button_RestorePassWordHash = new Button();
             label1 = new Label();
@@ -1914,6 +1916,8 @@
             // 
             // tabPage8
             // 
+            tabPage8.Controls.Add(checkBox_RestorePassWordHashDeleteBackupHash);
+            tabPage8.Controls.Add(label2);
             tabPage8.Controls.Add(textBox_PassWordHash);
             tabPage8.Controls.Add(button_RestorePassWordHash);
             tabPage8.Controls.Add(label1);
@@ -1961,6 +1965,19 @@
             resources.ApplyResources(tabPage8, "tabPage8");
             tabPage8.Name = "tabPage8";
             tabPage8.UseVisualStyleBackColor = true;
+            // 
+            // checkBox_RestorePassWordHashDeleteBackupHash
+            // 
+            checkBox_RestorePassWordHashDeleteBackupHash.BackColor = Color.Gainsboro;
+            resources.ApplyResources(checkBox_RestorePassWordHashDeleteBackupHash, "checkBox_RestorePassWordHashDeleteBackupHash");
+            checkBox_RestorePassWordHashDeleteBackupHash.Name = "checkBox_RestorePassWordHashDeleteBackupHash";
+            checkBox_RestorePassWordHashDeleteBackupHash.UseVisualStyleBackColor = false;
+            // 
+            // label2
+            // 
+            label2.BackColor = Color.FromArgb(224, 224, 224);
+            resources.ApplyResources(label2, "label2");
+            label2.Name = "label2";
             // 
             // textBox_PassWordHash
             // 
@@ -2548,5 +2565,7 @@
         private Button button_BackupPassWordHash;
         private Button button_RestorePassWordHash;
         private TextBox textBox_PassWordHash;
+        private CheckBox checkBox_RestorePassWordHashDeleteBackupHash;
+        private Label label2;
     }
 }

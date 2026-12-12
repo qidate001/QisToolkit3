@@ -3395,11 +3395,19 @@ namespace QisToolkit3.Forms
                 _currentHashOperationUser = null;
                 textBox_PassWordHash.Text = string.Empty;
 
-                // 删除本地的持久化备份，防止敏感信息长期留存在硬盘上
-                PasswordHashBackupHelper.DeleteBackupHashFromDisk(userName);
+                if (checkBox_RestorePassWordHashDeleteBackupHash.Checked)
+                {
+                    // 删除本地的持久化备份，防止敏感信息长期留存在硬盘上
+                    PasswordHashBackupHelper.DeleteBackupHashFromDisk(userName);
 
-                MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。\n\n哈希来源已安全清理。",
-                    "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。\n\n哈希来源已安全清理。",
+                        "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                else
+                {
+                    MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。",
+                        "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
             }
             else
             {
@@ -3428,10 +3436,7 @@ namespace QisToolkit3.Forms
                 "确认继续执行清除操作？",
                 "高风险操作 - 最终确认",
                 MessageBoxButtons.YesNo,
-                MessageBoxIcon.Warning) != DialogResult.Yes)
-            {
-                return;
-            }
+                MessageBoxIcon.Warning) != DialogResult.Yes) return;
 
             Application.DoEvents();
 

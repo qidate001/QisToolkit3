@@ -907,6 +907,253 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;label_ProductId.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="&gt;&gt;tabControl2.Name" xml:space="preserve">
+    <value>tabControl2</value>
+  </data>
+  <data name="&gt;&gt;tabControl2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabControl2.Parent" xml:space="preserve">
+    <value>tabPage6</value>
+  </data>
+  <data name="&gt;&gt;tabControl2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tabPage6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 36</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="tabPage6.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabPage6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1033, 801</value>
+  </data>
+  <data name="tabPage6.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="tabPage6.Text" xml:space="preserve">
+    <value>策略编辑</value>
+  </data>
+  <data name="&gt;&gt;tabPage6.Name" xml:space="preserve">
+    <value>tabPage6</value>
+  </data>
+  <data name="&gt;&gt;tabPage6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage6.Parent" xml:space="preserve">
+    <value>tabControl</value>
+  </data>
+  <data name="&gt;&gt;tabPage6.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.Name" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.Parent" xml:space="preserve">
+    <value>tabControl2</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tabControl2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="tabControl2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="tabControl2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1027, 795</value>
+  </data>
+  <data name="tabControl2.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;tabControl2.Name" xml:space="preserve">
+    <value>tabControl2</value>
+  </data>
+  <data name="&gt;&gt;tabControl2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabControl2.Parent" xml:space="preserve">
+    <value>tabPage6</value>
+  </data>
+  <data name="&gt;&gt;tabControl2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;comboBox_FilterAdministratorToken.Name" xml:space="preserve">
+    <value>comboBox_FilterAdministratorToken</value>
+  </data>
+  <data name="&gt;&gt;comboBox_FilterAdministratorToken.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_FilterAdministratorToken.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;comboBox_FilterAdministratorToken.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;label_FilterAdministratorToken.Name" xml:space="preserve">
+    <value>label_FilterAdministratorToken</value>
+  </data>
+  <data name="&gt;&gt;label_FilterAdministratorToken.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_FilterAdministratorToken.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;label_FilterAdministratorToken.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PromptOnSecureDesktop.Name" xml:space="preserve">
+    <value>comboBox_PromptOnSecureDesktop</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PromptOnSecureDesktop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PromptOnSecureDesktop.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PromptOnSecureDesktop.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;label_PromptOnSecureDesktop.Name" xml:space="preserve">
+    <value>label_PromptOnSecureDesktop</value>
+  </data>
+  <data name="&gt;&gt;label_PromptOnSecureDesktop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_PromptOnSecureDesktop.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;label_PromptOnSecureDesktop.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Save.Name" xml:space="preserve">
+    <value>button_UAC_Save</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Save.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Save.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Save.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Read.Name" xml:space="preserve">
+    <value>button_UAC_Read</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Read.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Read.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;button_UAC_Read.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorUser.Name" xml:space="preserve">
+    <value>comboBox_ConsentPromptBehaviorUser</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorUser.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorUser.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorUser.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorUser.Name" xml:space="preserve">
+    <value>label_ConsentPromptBehaviorUser</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorUser.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorUser.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorUser.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorAdmin.Name" xml:space="preserve">
+    <value>comboBox_ConsentPromptBehaviorAdmin</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorAdmin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorAdmin.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ConsentPromptBehaviorAdmin.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorAdmin.Name" xml:space="preserve">
+    <value>label_ConsentPromptBehaviorAdmin</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorAdmin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorAdmin.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;label_ConsentPromptBehaviorAdmin.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;comboBox_EnableLUA.Name" xml:space="preserve">
+    <value>comboBox_EnableLUA</value>
+  </data>
+  <data name="&gt;&gt;comboBox_EnableLUA.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_EnableLUA.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;comboBox_EnableLUA.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;label_EnableLUA.Name" xml:space="preserve">
+    <value>label_EnableLUA</value>
+  </data>
+  <data name="&gt;&gt;label_EnableLUA.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_EnableLUA.Parent" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;label_EnableLUA.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="tabPage_UAC.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 36</value>
+  </data>
+  <data name="tabPage_UAC.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabPage_UAC.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1019, 755</value>
+  </data>
+  <data name="tabPage_UAC.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="tabPage_UAC.Text" xml:space="preserve">
+    <value>用户账户控制</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.Name" xml:space="preserve">
+    <value>tabPage_UAC</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.Parent" xml:space="preserve">
+    <value>tabControl2</value>
+  </data>
+  <data name="&gt;&gt;tabPage_UAC.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
   <data name="comboBox_FilterAdministratorToken.Items" xml:space="preserve">
     <value>从不提示</value>
   </data>
@@ -949,7 +1196,6 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="label_FilterAdministratorToken.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 169</value>
   </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="label_FilterAdministratorToken.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 0, 4, 0</value>
   </data>
@@ -1253,83 +1499,635 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;label_EnableLUA.ZOrder" xml:space="preserve">
     <value>11</value>
   </data>
-  <data name="tabPage_UAC.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 36</value>
+  <data name="&gt;&gt;tabControl1.Name" xml:space="preserve">
+    <value>tabControl1</value>
   </data>
-  <data name="tabPage_UAC.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage_UAC.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1019, 755</value>
-  </data>
-  <data name="tabPage_UAC.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="tabPage_UAC.Text" xml:space="preserve">
-    <value>用户账户控制</value>
-  </data>
-  <data name="&gt;&gt;tabPage_UAC.Name" xml:space="preserve">
-    <value>tabPage_UAC</value>
-  </data>
-  <data name="&gt;&gt;tabPage_UAC.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabPage_UAC.Parent" xml:space="preserve">
-    <value>tabControl2</value>
-  </data>
-  <data name="&gt;&gt;tabPage_UAC.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="tabControl2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
-  </data>
-  <data name="tabControl2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
-  </data>
-  <data name="tabControl2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1027, 795</value>
-  </data>
-  <data name="tabControl2.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;tabControl2.Name" xml:space="preserve">
-    <value>tabControl2</value>
-  </data>
-  <data name="&gt;&gt;tabControl2.Type" xml:space="preserve">
+  <data name="&gt;&gt;tabControl1.Type" xml:space="preserve">
     <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;tabControl2.Parent" xml:space="preserve">
-    <value>tabPage6</value>
+  <data name="&gt;&gt;tabControl1.Parent" xml:space="preserve">
+    <value>tabPage3</value>
   </data>
-  <data name="&gt;&gt;tabControl2.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;tabControl1.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="tabPage6.Location" type="System.Drawing.Point, System.Drawing">
+  <data name="tabPage3.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 36</value>
   </data>
-  <data name="tabPage6.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+  <data name="tabPage3.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 3, 3, 3</value>
   </data>
-  <data name="tabPage6.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="tabPage3.Size" type="System.Drawing.Size, System.Drawing">
     <value>1033, 801</value>
   </data>
-  <data name="tabPage6.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
+  <data name="tabPage3.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
   </data>
-  <data name="tabPage6.Text" xml:space="preserve">
-    <value>策略编辑</value>
+  <data name="tabPage3.Text" xml:space="preserve">
+    <value>系统功能禁用</value>
   </data>
-  <data name="&gt;&gt;tabPage6.Name" xml:space="preserve">
-    <value>tabPage6</value>
+  <data name="&gt;&gt;tabPage3.Name" xml:space="preserve">
+    <value>tabPage3</value>
   </data>
-  <data name="&gt;&gt;tabPage6.Type" xml:space="preserve">
+  <data name="&gt;&gt;tabPage3.Type" xml:space="preserve">
     <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;tabPage6.Parent" xml:space="preserve">
+  <data name="&gt;&gt;tabPage3.Parent" xml:space="preserve">
     <value>tabControl</value>
   </data>
-  <data name="&gt;&gt;tabPage6.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;tabPage3.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.Name" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.Parent" xml:space="preserve">
+    <value>tabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;tabPage5.Name" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;tabPage5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage5.Parent" xml:space="preserve">
+    <value>tabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabPage5.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="tabControl1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="tabControl1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="tabControl1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1027, 795</value>
+  </data>
+  <data name="tabControl1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;tabControl1.Name" xml:space="preserve">
+    <value>tabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabControl1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabControl1.Parent" xml:space="preserve">
+    <value>tabPage3</value>
+  </data>
+  <data name="&gt;&gt;tabControl1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsMenu.Name" xml:space="preserve">
+    <value>checkBox_NoRecentDocsMenu</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsMenu.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsMenu.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoControlPanel.Name" xml:space="preserve">
+    <value>checkBox_NoControlPanel</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoControlPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoControlPanel.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoControlPanel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdatesPage.Name" xml:space="preserve">
+    <value>checkBox_NoWindowsUpdatesPage</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdatesPage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdatesPage.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdatesPage.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramInstall.Name" xml:space="preserve">
+    <value>checkBox_NoProgramInstall</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramInstall.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramInstall.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramInstall.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoUninstallFromStart_And_NoUninstallFromPrograms.Name" xml:space="preserve">
+    <value>checkBox_NoUninstallFromStart_And_NoUninstallFromPrograms</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoUninstallFromStart_And_NoUninstallFromPrograms.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoUninstallFromStart_And_NoUninstallFromPrograms.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoUninstallFromStart_And_NoUninstallFromPrograms.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramsAndFeatures.Name" xml:space="preserve">
+    <value>checkBox_NoProgramsAndFeatures</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramsAndFeatures.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramsAndFeatures.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoProgramsAndFeatures.ZOrder" xml:space="preserve">
     <value>5</value>
+  </data>
+  <data name="&gt;&gt;label11.Name" xml:space="preserve">
+    <value>label11</value>
+  </data>
+  <data name="&gt;&gt;label11.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label11.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;label11.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableRegistryTools.Name" xml:space="preserve">
+    <value>checkBox_DisableRegistryTools</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableRegistryTools.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableRegistryTools.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableRegistryTools.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableCMD.Name" xml:space="preserve">
+    <value>checkBox_DisableCMD</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableCMD.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableCMD.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableCMD.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;comboBox_RegPoliciesExplorer_Type.Name" xml:space="preserve">
+    <value>comboBox_RegPoliciesExplorer_Type</value>
+  </data>
+  <data name="&gt;&gt;comboBox_RegPoliciesExplorer_Type.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_RegPoliciesExplorer_Type.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;comboBox_RegPoliciesExplorer_Type.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Save.Name" xml:space="preserve">
+    <value>button_RegPoliciesExplorer_Save</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Save.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Save.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Save.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Set.Name" xml:space="preserve">
+    <value>button_RegPoliciesExplorer_Set</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Set.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Set.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Set.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Get.Name" xml:space="preserve">
+    <value>button_RegPoliciesExplorer_Get</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Get.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Get.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;button_RegPoliciesExplorer_Get.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;label7.Name" xml:space="preserve">
+    <value>label7</value>
+  </data>
+  <data name="&gt;&gt;label7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label7.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;label7.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetTaskbar.Name" xml:space="preserve">
+    <value>checkBox_NoSetTaskbar</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetTaskbar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetTaskbar.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetTaskbar.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdate.Name" xml:space="preserve">
+    <value>checkBox_NoWindowsUpdate</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdate.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoWindowsUpdate.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetActiveDesktop.Name" xml:space="preserve">
+    <value>checkBox_NoSetActiveDesktop</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetActiveDesktop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetActiveDesktop.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetActiveDesktop.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoPrinterTabs.Name" xml:space="preserve">
+    <value>checkBox_NoPrinterTabs</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoPrinterTabs.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoPrinterTabs.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoPrinterTabs.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDeletePrinter.Name" xml:space="preserve">
+    <value>checkBox_NoDeletePrinter</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDeletePrinter.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDeletePrinter.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDeletePrinter.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoAddPrinter.Name" xml:space="preserve">
+    <value>checkBox_NoAddPrinter</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoAddPrinter.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoAddPrinter.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoAddPrinter.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoTrayContextMenu.Name" xml:space="preserve">
+    <value>checkBox_NoTrayContextMenu</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoTrayContextMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoTrayContextMenu.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoTrayContextMenu.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoViewContextMenu.Name" xml:space="preserve">
+    <value>checkBox_NoViewContextMenu</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoViewContextMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoViewContextMenu.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoViewContextMenu.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoChangeStartMenu.Name" xml:space="preserve">
+    <value>checkBox_NoChangeStartMenu</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoChangeStartMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoChangeStartMenu.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoChangeStartMenu.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoActiveDesktop.Name" xml:space="preserve">
+    <value>checkBox_NoActiveDesktop</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoActiveDesktop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoActiveDesktop.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoActiveDesktop.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFileMenu.Name" xml:space="preserve">
+    <value>checkBox_NoFileMenu</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFileMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFileMenu.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFileMenu.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSaveSettings.Name" xml:space="preserve">
+    <value>checkBox_NoSaveSettings</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSaveSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSaveSettings.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSaveSettings.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoNetHood.Name" xml:space="preserve">
+    <value>checkBox_NoNetHood</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoNetHood.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoNetHood.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoNetHood.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoInternetIcon.Name" xml:space="preserve">
+    <value>checkBox_NoInternetIcon</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoInternetIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoInternetIcon.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoInternetIcon.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;label4.Name" xml:space="preserve">
+    <value>label4</value>
+  </data>
+  <data name="&gt;&gt;label4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label4.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsHistory.Name" xml:space="preserve">
+    <value>checkBox_NoRecentDocsHistory</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsHistory.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsHistory.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRecentDocsHistory.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="&gt;&gt;checkBox_ClearRecentDocsonExit.Name" xml:space="preserve">
+    <value>checkBox_ClearRecentDocsonExit</value>
+  </data>
+  <data name="&gt;&gt;checkBox_ClearRecentDocsonExit.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_ClearRecentDocsonExit.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_ClearRecentDocsonExit.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoStartBanner.Name" xml:space="preserve">
+    <value>checkBox_NoStartBanner</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoStartBanner.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoStartBanner.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoStartBanner.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="&gt;&gt;checkBox_EditLevel.Name" xml:space="preserve">
+    <value>checkBox_EditLevel</value>
+  </data>
+  <data name="&gt;&gt;checkBox_EditLevel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_EditLevel.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_EditLevel.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFavoritesMenu.Name" xml:space="preserve">
+    <value>checkBox_NoFavoritesMenu</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFavoritesMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFavoritesMenu.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoFavoritesMenu.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetFolders.Name" xml:space="preserve">
+    <value>checkBox_NoSetFolders</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetFolders.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetFolders.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoSetFolders.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Nofind.Name" xml:space="preserve">
+    <value>checkBox_Nofind</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Nofind.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Nofind.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Nofind.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableTaskMgr.Name" xml:space="preserve">
+    <value>checkBox_DisableTaskMgr</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableTaskMgr.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableTaskMgr.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_DisableTaskMgr.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRun.Name" xml:space="preserve">
+    <value>checkBox_NoRun</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRun.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRun.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoRun.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NofolderOptions.Name" xml:space="preserve">
+    <value>checkBox_NofolderOptions</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NofolderOptions.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NofolderOptions.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NofolderOptions.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoLogOff.Name" xml:space="preserve">
+    <value>checkBox_NoLogOff</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoLogOff.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoLogOff.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoLogOff.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDriveTypeAutoRun.Name" xml:space="preserve">
+    <value>checkBox_NoDriveTypeAutoRun</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDriveTypeAutoRun.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDriveTypeAutoRun.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDriveTypeAutoRun.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDesktop.Name" xml:space="preserve">
+    <value>checkBox_NoDesktop</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDesktop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDesktop.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoDesktop.ZOrder" xml:space="preserve">
+    <value>41</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoClose.Name" xml:space="preserve">
+    <value>checkBox_NoClose</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoClose.Parent" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_NoClose.ZOrder" xml:space="preserve">
+    <value>42</value>
+  </data>
+  <data name="tabPage4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 36</value>
+  </data>
+  <data name="tabPage4.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabPage4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1019, 755</value>
+  </data>
+  <data name="tabPage4.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tabPage4.Text" xml:space="preserve">
+    <value>通用功能</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.Name" xml:space="preserve">
+    <value>tabPage4</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.Parent" xml:space="preserve">
+    <value>tabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabPage4.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="checkBox_NoRecentDocsMenu.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2633,32 +3431,224 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;checkBox_NoClose.ZOrder" xml:space="preserve">
     <value>42</value>
   </data>
-  <data name="tabPage4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 36</value>
+  <data name="&gt;&gt;button_RegWinDefender_NoSystem.Name" xml:space="preserve">
+    <value>button_RegWinDefender_NoSystem</value>
   </data>
-  <data name="tabPage4.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+  <data name="&gt;&gt;button_RegWinDefender_NoSystem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_NoSystem.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_NoSystem.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Save.Name" xml:space="preserve">
+    <value>button_RegWinDefender_Save</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Save.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Save.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Save.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Get.Name" xml:space="preserve">
+    <value>button_RegWinDefender_Get</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Get.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Get.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;button_RegWinDefender_Get.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBlockAtFirstSeen.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableBlockAtFirstSeen</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBlockAtFirstSeen.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBlockAtFirstSeen.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBlockAtFirstSeen.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;label10.Name" xml:space="preserve">
+    <value>label10</value>
+  </data>
+  <data name="&gt;&gt;label10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label10.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;label10.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring2.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableRealtimeMonitoring2</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring2.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring2.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableScanOnRealtimeEnable.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableScanOnRealtimeEnable</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableScanOnRealtimeEnable.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableScanOnRealtimeEnable.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableScanOnRealtimeEnable.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableOnAccessProtection.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableOnAccessProtection</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableOnAccessProtection.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableOnAccessProtection.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableOnAccessProtection.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;label9.Name" xml:space="preserve">
+    <value>label9</value>
+  </data>
+  <data name="&gt;&gt;label9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label9.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;label9.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBehaviorMonitoring.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableBehaviorMonitoring</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBehaviorMonitoring.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBehaviorMonitoring.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableBehaviorMonitoring.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRoutinelyTakingAction.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableRoutinelyTakingAction</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRoutinelyTakingAction.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRoutinelyTakingAction.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRoutinelyTakingAction.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableSpecialRunningModes.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableSpecialRunningModes</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableSpecialRunningModes.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableSpecialRunningModes.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableSpecialRunningModes.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiVirus.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableAntiVirus</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiVirus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiVirus.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiVirus.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableRealtimeMonitoring</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableRealtimeMonitoring.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;label8.Name" xml:space="preserve">
+    <value>label8</value>
+  </data>
+  <data name="&gt;&gt;label8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label8.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;label8.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiSpyware.Name" xml:space="preserve">
+    <value>checkBox_WinDefender_DisableAntiSpyware</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiSpyware.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiSpyware.Parent" xml:space="preserve">
+    <value>tabPage5</value>
+  </data>
+  <data name="&gt;&gt;checkBox_WinDefender_DisableAntiSpyware.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="tabPage5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 29</value>
+  </data>
+  <data name="tabPage5.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 3, 3, 3</value>
   </data>
-  <data name="tabPage4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1019, 755</value>
+  <data name="tabPage5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1019, 762</value>
   </data>
-  <data name="tabPage4.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
+  <data name="tabPage5.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
   </data>
-  <data name="tabPage4.Text" xml:space="preserve">
-    <value>通用功能</value>
+  <data name="tabPage5.Text" xml:space="preserve">
+    <value>Windows Defender</value>
   </data>
-  <data name="&gt;&gt;tabPage4.Name" xml:space="preserve">
-    <value>tabPage4</value>
+  <data name="&gt;&gt;tabPage5.Name" xml:space="preserve">
+    <value>tabPage5</value>
   </data>
-  <data name="&gt;&gt;tabPage4.Type" xml:space="preserve">
+  <data name="&gt;&gt;tabPage5.Type" xml:space="preserve">
     <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;tabPage4.Parent" xml:space="preserve">
+  <data name="&gt;&gt;tabPage5.Parent" xml:space="preserve">
     <value>tabControl1</value>
   </data>
-  <data name="&gt;&gt;tabPage4.ZOrder" xml:space="preserve">
-    <value>0</value>
+  <data name="&gt;&gt;tabPage5.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="button_RegWinDefender_NoSystem.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -3149,84 +4139,6 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;checkBox_WinDefender_DisableAntiSpyware.ZOrder" xml:space="preserve">
     <value>15</value>
   </data>
-  <data name="tabPage5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 29</value>
-  </data>
-  <data name="tabPage5.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage5.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1019, 762</value>
-  </data>
-  <data name="tabPage5.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="tabPage5.Text" xml:space="preserve">
-    <value>Windows Defender</value>
-  </data>
-  <data name="&gt;&gt;tabPage5.Name" xml:space="preserve">
-    <value>tabPage5</value>
-  </data>
-  <data name="&gt;&gt;tabPage5.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabPage5.Parent" xml:space="preserve">
-    <value>tabControl1</value>
-  </data>
-  <data name="&gt;&gt;tabPage5.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="tabControl1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
-  </data>
-  <data name="tabControl1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
-  </data>
-  <data name="tabControl1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1027, 795</value>
-  </data>
-  <data name="tabControl1.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;tabControl1.Name" xml:space="preserve">
-    <value>tabControl1</value>
-  </data>
-  <data name="&gt;&gt;tabControl1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabControl1.Parent" xml:space="preserve">
-    <value>tabPage3</value>
-  </data>
-  <data name="&gt;&gt;tabControl1.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="tabPage3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 36</value>
-  </data>
-  <data name="tabPage3.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1033, 801</value>
-  </data>
-  <data name="tabPage3.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="tabPage3.Text" xml:space="preserve">
-    <value>系统功能禁用</value>
-  </data>
-  <data name="&gt;&gt;tabPage3.Name" xml:space="preserve">
-    <value>tabPage3</value>
-  </data>
-  <data name="&gt;&gt;tabPage3.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabPage3.Parent" xml:space="preserve">
-    <value>tabControl</value>
-  </data>
-  <data name="&gt;&gt;tabPage3.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
   <data name="tabPage1.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 36</value>
   </data>
@@ -3253,6 +4165,828 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   </data>
   <data name="&gt;&gt;tabPage1.ZOrder" xml:space="preserve">
     <value>3</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Name" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Name" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;groupBoxOEM.Name" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;groupBoxOEM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBoxOEM.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;groupBoxOEM.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="tabPage2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 36</value>
+  </data>
+  <data name="tabPage2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="tabPage2.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="tabPage2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1033, 801</value>
+  </data>
+  <data name="tabPage2.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="tabPage2.Text" xml:space="preserve">
+    <value>系统信息</value>
+  </data>
+  <data name="&gt;&gt;tabPage2.Name" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;tabPage2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage2.Parent" xml:space="preserve">
+    <value>tabControl</value>
+  </data>
+  <data name="&gt;&gt;tabPage2.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductId.Name" xml:space="preserve">
+    <value>comboBox_ProductId</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductId.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductId.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductId.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;button_ProductId.Name" xml:space="preserve">
+    <value>button_ProductId</value>
+  </data>
+  <data name="&gt;&gt;button_ProductId.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_ProductId.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_ProductId.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WinREVersion.Name" xml:space="preserve">
+    <value>comboBox_WinREVersion</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WinREVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WinREVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WinREVersion.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;label_WinREVersion.Name" xml:space="preserve">
+    <value>label_WinREVersion</value>
+  </data>
+  <data name="&gt;&gt;label_WinREVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_WinREVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_WinREVersion.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;button_WinREVersion.Name" xml:space="preserve">
+    <value>button_WinREVersion</value>
+  </data>
+  <data name="&gt;&gt;button_WinREVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_WinREVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_WinREVersion.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UBR.Name" xml:space="preserve">
+    <value>comboBox_UBR</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UBR.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UBR.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UBR.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;button_UBR.Name" xml:space="preserve">
+    <value>button_UBR</value>
+  </data>
+  <data name="&gt;&gt;button_UBR.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_UBR.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_UBR.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLab.Name" xml:space="preserve">
+    <value>comboBox_BuildLab</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLab.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLab.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;label_BuildLab.Name" xml:space="preserve">
+    <value>label_BuildLab</value>
+  </data>
+  <data name="&gt;&gt;label_BuildLab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_BuildLab.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_BuildLab.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLab.Name" xml:space="preserve">
+    <value>button_BuildLab</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLab.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLab.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ReleaseId.Name" xml:space="preserve">
+    <value>comboBox_ReleaseId</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ReleaseId.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ReleaseId.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ReleaseId.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;button_ReleaseId.Name" xml:space="preserve">
+    <value>button_ReleaseId</value>
+  </data>
+  <data name="&gt;&gt;button_ReleaseId.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_ReleaseId.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_ReleaseId.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PathName.Name" xml:space="preserve">
+    <value>comboBox_PathName</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PathName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PathName.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PathName.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;label_PathName.Name" xml:space="preserve">
+    <value>label_PathName</value>
+  </data>
+  <data name="&gt;&gt;label_PathName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_PathName.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_PathName.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;button_PathName.Name" xml:space="preserve">
+    <value>button_PathName</value>
+  </data>
+  <data name="&gt;&gt;button_PathName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_PathName.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_PathName.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SystemRoot.Name" xml:space="preserve">
+    <value>comboBox_SystemRoot</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SystemRoot.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SystemRoot.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SystemRoot.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;comboBox_InstallationType.Name" xml:space="preserve">
+    <value>comboBox_InstallationType</value>
+  </data>
+  <data name="&gt;&gt;comboBox_InstallationType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_InstallationType.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_InstallationType.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;button_SystemRoot.Name" xml:space="preserve">
+    <value>button_SystemRoot</value>
+  </data>
+  <data name="&gt;&gt;button_SystemRoot.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_SystemRoot.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_SystemRoot.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="&gt;&gt;button_InstallationType.Name" xml:space="preserve">
+    <value>button_InstallationType</value>
+  </data>
+  <data name="&gt;&gt;button_InstallationType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_InstallationType.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_InstallationType.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentType.Name" xml:space="preserve">
+    <value>comboBox_CurrentType</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentType.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentType.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentType.Name" xml:space="preserve">
+    <value>label_CurrentType</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentType.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentType.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentType.Name" xml:space="preserve">
+    <value>button_CurrentType</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentType.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentType.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="&gt;&gt;comboBox_DisplayVersion.Name" xml:space="preserve">
+    <value>comboBox_DisplayVersion</value>
+  </data>
+  <data name="&gt;&gt;comboBox_DisplayVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_DisplayVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_DisplayVersion.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;label_DisplayVersion.Name" xml:space="preserve">
+    <value>label_DisplayVersion</value>
+  </data>
+  <data name="&gt;&gt;label_DisplayVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_DisplayVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_DisplayVersion.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="&gt;&gt;button_DisplayVersion.Name" xml:space="preserve">
+    <value>button_DisplayVersion</value>
+  </data>
+  <data name="&gt;&gt;button_DisplayVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_DisplayVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_DisplayVersion.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMinorVersionNumber.Name" xml:space="preserve">
+    <value>comboBox_CurrentMinorVersionNumber</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMinorVersionNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMinorVersionNumber.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMinorVersionNumber.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMajorVersionNumber.Name" xml:space="preserve">
+    <value>comboBox_CurrentMajorVersionNumber</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMajorVersionNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMajorVersionNumber.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentMajorVersionNumber.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMinorVersionNumber.Name" xml:space="preserve">
+    <value>button_CurrentMinorVersionNumber</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMinorVersionNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMinorVersionNumber.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMinorVersionNumber.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMajorVersionNumber.Name" xml:space="preserve">
+    <value>button_CurrentMajorVersionNumber</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMajorVersionNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMajorVersionNumber.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentMajorVersionNumber.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentVersion.Name" xml:space="preserve">
+    <value>comboBox_CurrentVersion</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentVersion.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentVersion.Name" xml:space="preserve">
+    <value>label_CurrentVersion</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_CurrentVersion.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentVersion.Name" xml:space="preserve">
+    <value>button_CurrentVersion</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentVersion.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentVersion.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildGUID.Name" xml:space="preserve">
+    <value>comboBox_BuildGUID</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildGUID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildGUID.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildGUID.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="&gt;&gt;label_BuildGUID.Name" xml:space="preserve">
+    <value>label_BuildGUID</value>
+  </data>
+  <data name="&gt;&gt;label_BuildGUID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_BuildGUID.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_BuildGUID.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <data name="&gt;&gt;button_BuildGUID.Name" xml:space="preserve">
+    <value>button_BuildGUID</value>
+  </data>
+  <data name="&gt;&gt;button_BuildGUID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_BuildGUID.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_BuildGUID.ZOrder" xml:space="preserve">
+    <value>41</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildBranch.Name" xml:space="preserve">
+    <value>comboBox_BuildBranch</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildBranch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildBranch.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildBranch.ZOrder" xml:space="preserve">
+    <value>44</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BaseBuildRevisionNumber.Name" xml:space="preserve">
+    <value>comboBox_BaseBuildRevisionNumber</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BaseBuildRevisionNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BaseBuildRevisionNumber.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BaseBuildRevisionNumber.ZOrder" xml:space="preserve">
+    <value>45</value>
+  </data>
+  <data name="&gt;&gt;button_BuildBranch.Name" xml:space="preserve">
+    <value>button_BuildBranch</value>
+  </data>
+  <data name="&gt;&gt;button_BuildBranch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_BuildBranch.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_BuildBranch.ZOrder" xml:space="preserve">
+    <value>46</value>
+  </data>
+  <data name="&gt;&gt;button_BaseBuildRevisionNumber.Name" xml:space="preserve">
+    <value>button_BaseBuildRevisionNumber</value>
+  </data>
+  <data name="&gt;&gt;button_BaseBuildRevisionNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_BaseBuildRevisionNumber.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_BaseBuildRevisionNumber.ZOrder" xml:space="preserve">
+    <value>47</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentBuild.Name" xml:space="preserve">
+    <value>comboBox_CurrentBuild</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentBuild.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentBuild.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CurrentBuild.ZOrder" xml:space="preserve">
+    <value>50</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLabEx.Name" xml:space="preserve">
+    <value>comboBox_BuildLabEx</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLabEx.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLabEx.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_BuildLabEx.ZOrder" xml:space="preserve">
+    <value>51</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentBuild.Name" xml:space="preserve">
+    <value>button_CurrentBuild</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentBuild.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentBuild.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_CurrentBuild.ZOrder" xml:space="preserve">
+    <value>52</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLabEx.Name" xml:space="preserve">
+    <value>button_BuildLabEx</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLabEx.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLabEx.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_BuildLabEx.ZOrder" xml:space="preserve">
+    <value>53</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductName.Name" xml:space="preserve">
+    <value>comboBox_ProductName</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductName.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_ProductName.ZOrder" xml:space="preserve">
+    <value>54</value>
+  </data>
+  <data name="&gt;&gt;label_ProductName.Name" xml:space="preserve">
+    <value>label_ProductName</value>
+  </data>
+  <data name="&gt;&gt;label_ProductName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_ProductName.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_ProductName.ZOrder" xml:space="preserve">
+    <value>55</value>
+  </data>
+  <data name="&gt;&gt;button_ProductName.Name" xml:space="preserve">
+    <value>button_ProductName</value>
+  </data>
+  <data name="&gt;&gt;button_ProductName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_ProductName.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_ProductName.ZOrder" xml:space="preserve">
+    <value>56</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SoftwareType.Name" xml:space="preserve">
+    <value>comboBox_SoftwareType</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SoftwareType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SoftwareType.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_SoftwareType.ZOrder" xml:space="preserve">
+    <value>59</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CompositionEditionID.Name" xml:space="preserve">
+    <value>comboBox_CompositionEditionID</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CompositionEditionID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CompositionEditionID.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_CompositionEditionID.ZOrder" xml:space="preserve">
+    <value>60</value>
+  </data>
+  <data name="&gt;&gt;button_SoftwareType.Name" xml:space="preserve">
+    <value>button_SoftwareType</value>
+  </data>
+  <data name="&gt;&gt;button_SoftwareType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_SoftwareType.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_SoftwareType.ZOrder" xml:space="preserve">
+    <value>61</value>
+  </data>
+  <data name="&gt;&gt;button_CompositionEditionID.Name" xml:space="preserve">
+    <value>button_CompositionEditionID</value>
+  </data>
+  <data name="&gt;&gt;button_CompositionEditionID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_CompositionEditionID.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_CompositionEditionID.ZOrder" xml:space="preserve">
+    <value>62</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WindowsEditionID.Name" xml:space="preserve">
+    <value>comboBox_WindowsEditionID</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WindowsEditionID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WindowsEditionID.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_WindowsEditionID.ZOrder" xml:space="preserve">
+    <value>63</value>
+  </data>
+  <data name="&gt;&gt;label_WindowsEditionID.Name" xml:space="preserve">
+    <value>label_WindowsEditionID</value>
+  </data>
+  <data name="&gt;&gt;label_WindowsEditionID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_WindowsEditionID.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;label_WindowsEditionID.ZOrder" xml:space="preserve">
+    <value>64</value>
+  </data>
+  <data name="&gt;&gt;button_WindowsEditionID_Set.Name" xml:space="preserve">
+    <value>button_WindowsEditionID_Set</value>
+  </data>
+  <data name="&gt;&gt;button_WindowsEditionID_Set.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_WindowsEditionID_Set.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_WindowsEditionID_Set.ZOrder" xml:space="preserve">
+    <value>65</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOrganization.Name" xml:space="preserve">
+    <value>comboBox_registeredOrganization</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOrganization.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOrganization.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOrganization.ZOrder" xml:space="preserve">
+    <value>68</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOwner.Name" xml:space="preserve">
+    <value>comboBox_registeredOwner</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOwner.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOwner.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;comboBox_registeredOwner.ZOrder" xml:space="preserve">
+    <value>69</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOrganization.Name" xml:space="preserve">
+    <value>button_registeredOrganization</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOrganization.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOrganization.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOrganization.ZOrder" xml:space="preserve">
+    <value>70</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOwner.Name" xml:space="preserve">
+    <value>button_registeredOwner</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOwner.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOwner.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_registeredOwner.ZOrder" xml:space="preserve">
+    <value>71</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticecaption.Name" xml:space="preserve">
+    <value>textBox_legalnoticecaption</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticecaption.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticecaption.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticecaption.ZOrder" xml:space="preserve">
+    <value>72</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticetext.Name" xml:space="preserve">
+    <value>button_legalnoticetext</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticetext.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticetext.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticetext.ZOrder" xml:space="preserve">
+    <value>73</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticetext.Name" xml:space="preserve">
+    <value>textBox_legalnoticetext</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticetext.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticetext.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;textBox_legalnoticetext.ZOrder" xml:space="preserve">
+    <value>74</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticecaption.Name" xml:space="preserve">
+    <value>button_legalnoticecaption</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticecaption.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticecaption.Parent" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;button_legalnoticecaption.ZOrder" xml:space="preserve">
+    <value>76</value>
+  </data>
+  <data name="groupBox_WindowsSystemIdentification.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 247</value>
+  </data>
+  <data name="groupBox_WindowsSystemIdentification.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1011, 551</value>
+  </data>
+  <data name="groupBox_WindowsSystemIdentification.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="groupBox_WindowsSystemIdentification.Text" xml:space="preserve">
+    <value>Windows 系统标识</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Name" xml:space="preserve">
+    <value>groupBox_WindowsSystemIdentification</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="comboBox_ProductId.Items" xml:space="preserve">
     <value>Windows 用户</value>
@@ -5033,29 +6767,173 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;button_legalnoticecaption.ZOrder" xml:space="preserve">
     <value>76</value>
   </data>
-  <data name="groupBox_WindowsSystemIdentification.Location" type="System.Drawing.Point, System.Drawing">
-    <value>8, 247</value>
+  <data name="&gt;&gt;button_GpuName_SetDeviceDesc.Name" xml:space="preserve">
+    <value>button_GpuName_SetDeviceDesc</value>
   </data>
-  <data name="groupBox_WindowsSystemIdentification.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1011, 551</value>
+  <data name="&gt;&gt;button_GpuName_SetDeviceDesc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="groupBox_WindowsSystemIdentification.TabIndex" type="System.Int32, mscorlib">
-    <value>17</value>
+  <data name="&gt;&gt;button_GpuName_SetDeviceDesc.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
   </data>
-  <data name="groupBox_WindowsSystemIdentification.Text" xml:space="preserve">
-    <value>Windows 系统标识</value>
+  <data name="&gt;&gt;button_GpuName_SetDeviceDesc.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
-  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Name" xml:space="preserve">
-    <value>groupBox_WindowsSystemIdentification</value>
+  <data name="&gt;&gt;button_GpuName_DeleteFriendlyName.Name" xml:space="preserve">
+    <value>button_GpuName_DeleteFriendlyName</value>
   </data>
-  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Type" xml:space="preserve">
+  <data name="&gt;&gt;button_GpuName_DeleteFriendlyName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_DeleteFriendlyName.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_DeleteFriendlyName.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;label16.Name" xml:space="preserve">
+    <value>label16</value>
+  </data>
+  <data name="&gt;&gt;label16.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label16.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;label16.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GPUPNPDeviceID.Name" xml:space="preserve">
+    <value>comboBox_GPUPNPDeviceID</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GPUPNPDeviceID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GPUPNPDeviceID.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GPUPNPDeviceID.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_SetFriendlyName.Name" xml:space="preserve">
+    <value>button_GpuName_SetFriendlyName</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_SetFriendlyName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_SetFriendlyName.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_SetFriendlyName.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Get.Name" xml:space="preserve">
+    <value>button_GPUPNPDeviceID_Get</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Get.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Get.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Get.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Set.Name" xml:space="preserve">
+    <value>button_GPUPNPDeviceID_Set</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Set.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Set.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;button_GPUPNPDeviceID_Set.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GpuName.Name" xml:space="preserve">
+    <value>comboBox_GpuName</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GpuName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GpuName.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;comboBox_GpuName.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_Get.Name" xml:space="preserve">
+    <value>button_GpuName_Get</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_Get.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_Get.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;button_GpuName_Get.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;comboBoxCpuName.Name" xml:space="preserve">
+    <value>comboBoxCpuName</value>
+  </data>
+  <data name="&gt;&gt;comboBoxCpuName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBoxCpuName.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;comboBoxCpuName.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;buttonGetCpuName.Name" xml:space="preserve">
+    <value>buttonGetCpuName</value>
+  </data>
+  <data name="&gt;&gt;buttonGetCpuName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonGetCpuName.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;buttonGetCpuName.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;buttonSetCpuName.Name" xml:space="preserve">
+    <value>buttonSetCpuName</value>
+  </data>
+  <data name="&gt;&gt;buttonSetCpuName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonSetCpuName.Parent" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;buttonSetCpuName.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="groupBox_HardwarePseudoRenaming.Location" type="System.Drawing.Point, System.Drawing">
+    <value>429, 7</value>
+  </data>
+  <data name="groupBox_HardwarePseudoRenaming.Size" type="System.Drawing.Size, System.Drawing">
+    <value>596, 234</value>
+  </data>
+  <data name="groupBox_HardwarePseudoRenaming.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="groupBox_HardwarePseudoRenaming.Text" xml:space="preserve">
+    <value>硬件伪改名</value>
+  </data>
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Name" xml:space="preserve">
+    <value>groupBox_HardwarePseudoRenaming</value>
+  </data>
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Type" xml:space="preserve">
     <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.Parent" xml:space="preserve">
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Parent" xml:space="preserve">
     <value>tabPage2</value>
   </data>
-  <data name="&gt;&gt;groupBox_WindowsSystemIdentification.ZOrder" xml:space="preserve">
-    <value>0</value>
+  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="button_GpuName_SetDeviceDesc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
@@ -5549,29 +7427,221 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;buttonSetCpuName.ZOrder" xml:space="preserve">
     <value>14</value>
   </data>
-  <data name="groupBox_HardwarePseudoRenaming.Location" type="System.Drawing.Point, System.Drawing">
-    <value>429, 7</value>
+  <data name="&gt;&gt;button_OEM_SupportURL.Name" xml:space="preserve">
+    <value>button_OEM_SupportURL</value>
   </data>
-  <data name="groupBox_HardwarePseudoRenaming.Size" type="System.Drawing.Size, System.Drawing">
-    <value>596, 234</value>
+  <data name="&gt;&gt;button_OEM_SupportURL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="groupBox_HardwarePseudoRenaming.TabIndex" type="System.Int32, mscorlib">
+  <data name="&gt;&gt;button_OEM_SupportURL.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportURL.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportURL.Name" xml:space="preserve">
+    <value>textBox_OEM_SupportURL</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportURL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportURL.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportURL.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportURL.Name" xml:space="preserve">
+    <value>label_OEM_SupportURL</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportURL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportURL.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportURL.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportPhone.Name" xml:space="preserve">
+    <value>button_OEM_SupportPhone</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportPhone.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportPhone.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportPhone.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportPhone.Name" xml:space="preserve">
+    <value>textBox_OEM_SupportPhone</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportPhone.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportPhone.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportPhone.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportPhone.Name" xml:space="preserve">
+    <value>label_OEM_SupportPhone</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportPhone.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportPhone.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportPhone.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportHours.Name" xml:space="preserve">
+    <value>button_OEM_SupportHours</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportHours.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportHours.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_SupportHours.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportHours.Name" xml:space="preserve">
+    <value>textBox_OEM_SupportHours</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportHours.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportHours.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_SupportHours.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportHours.Name" xml:space="preserve">
+    <value>label_OEM_SupportHours</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportHours.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportHours.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_SupportHours.ZOrder" xml:space="preserve">
     <value>8</value>
   </data>
-  <data name="groupBox_HardwarePseudoRenaming.Text" xml:space="preserve">
-    <value>硬件伪改名</value>
+  <data name="&gt;&gt;button_OEM_Model.Name" xml:space="preserve">
+    <value>button_OEM_Model</value>
   </data>
-  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Name" xml:space="preserve">
-    <value>groupBox_HardwarePseudoRenaming</value>
+  <data name="&gt;&gt;button_OEM_Model.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Type" xml:space="preserve">
+  <data name="&gt;&gt;button_OEM_Model.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_Model.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_Model.Name" xml:space="preserve">
+    <value>textBox_OEM_Model</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_Model.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_Model.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_Model.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_Model.Name" xml:space="preserve">
+    <value>label_OEM_Model</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_Model.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_Model.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_Model.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_ManuFacturer.Name" xml:space="preserve">
+    <value>button_OEM_ManuFacturer</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_ManuFacturer.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_ManuFacturer.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;button_OEM_ManuFacturer.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_ManuFacturer.Name" xml:space="preserve">
+    <value>textBox_OEM_ManuFacturer</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_ManuFacturer.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_ManuFacturer.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;textBox_OEM_ManuFacturer.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_ManuFacturer.Name" xml:space="preserve">
+    <value>label_OEM_ManuFacturer</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_ManuFacturer.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_ManuFacturer.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;label_OEM_ManuFacturer.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOEM.Name" xml:space="preserve">
+    <value>checkBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOEM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOEM.Parent" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOEM.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="groupBoxOEM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 7</value>
+  </data>
+  <data name="groupBoxOEM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>415, 234</value>
+  </data>
+  <data name="groupBoxOEM.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="groupBoxOEM.Text" xml:space="preserve">
+    <value>OEM支持商修改</value>
+  </data>
+  <data name="&gt;&gt;groupBoxOEM.Name" xml:space="preserve">
+    <value>groupBoxOEM</value>
+  </data>
+  <data name="&gt;&gt;groupBoxOEM.Type" xml:space="preserve">
     <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.Parent" xml:space="preserve">
+  <data name="&gt;&gt;groupBoxOEM.Parent" xml:space="preserve">
     <value>tabPage2</value>
   </data>
-  <data name="&gt;&gt;groupBox_HardwarePseudoRenaming.ZOrder" xml:space="preserve">
-    <value>1</value>
+  <data name="&gt;&gt;groupBoxOEM.ZOrder" xml:space="preserve">
+    <value>2</value>
   </data>
   <data name="button_OEM_SupportURL.Enabled" type="System.Boolean, mscorlib">
     <value>False</value>
@@ -5996,59 +8066,71 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;checkBoxOEM.ZOrder" xml:space="preserve">
     <value>15</value>
   </data>
-  <data name="groupBoxOEM.Location" type="System.Drawing.Point, System.Drawing">
-    <value>8, 7</value>
+  <data name="&gt;&gt;comboBox_cmd_autorun.Name" xml:space="preserve">
+    <value>comboBox_cmd_autorun</value>
   </data>
-  <data name="groupBoxOEM.Size" type="System.Drawing.Size, System.Drawing">
-    <value>415, 234</value>
+  <data name="&gt;&gt;comboBox_cmd_autorun.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="groupBoxOEM.TabIndex" type="System.Int32, mscorlib">
+  <data name="&gt;&gt;comboBox_cmd_autorun.Parent" xml:space="preserve">
+    <value>tabPageCMD</value>
+  </data>
+  <data name="&gt;&gt;comboBox_cmd_autorun.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;button_cmd_autorun.Name" xml:space="preserve">
+    <value>button_cmd_autorun</value>
+  </data>
+  <data name="&gt;&gt;button_cmd_autorun.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_cmd_autorun.Parent" xml:space="preserve">
+    <value>tabPageCMD</value>
+  </data>
+  <data name="&gt;&gt;button_cmd_autorun.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="groupBoxOEM.Text" xml:space="preserve">
-    <value>OEM支持商修改</value>
+  <data name="&gt;&gt;checkBox_cmd_autorun.Name" xml:space="preserve">
+    <value>checkBox_cmd_autorun</value>
   </data>
-  <data name="&gt;&gt;groupBoxOEM.Name" xml:space="preserve">
-    <value>groupBoxOEM</value>
+  <data name="&gt;&gt;checkBox_cmd_autorun.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;groupBoxOEM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;checkBox_cmd_autorun.Parent" xml:space="preserve">
+    <value>tabPageCMD</value>
   </data>
-  <data name="&gt;&gt;groupBoxOEM.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;groupBoxOEM.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;checkBox_cmd_autorun.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="tabPage2.Location" type="System.Drawing.Point, System.Drawing">
+  <data name="tabPageCMD.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 36</value>
   </data>
-  <data name="tabPage2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+  <data name="tabPageCMD.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
-  <data name="tabPage2.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+  <data name="tabPageCMD.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
-  <data name="tabPage2.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="tabPageCMD.Size" type="System.Drawing.Size, System.Drawing">
     <value>1033, 801</value>
   </data>
-  <data name="tabPage2.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
+  <data name="tabPageCMD.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
   </data>
-  <data name="tabPage2.Text" xml:space="preserve">
-    <value>系统信息</value>
+  <data name="tabPageCMD.Text" xml:space="preserve">
+    <value>命令提示符</value>
   </data>
-  <data name="&gt;&gt;tabPage2.Name" xml:space="preserve">
-    <value>tabPage2</value>
+  <data name="&gt;&gt;tabPageCMD.Name" xml:space="preserve">
+    <value>tabPageCMD</value>
   </data>
-  <data name="&gt;&gt;tabPage2.Type" xml:space="preserve">
+  <data name="&gt;&gt;tabPageCMD.Type" xml:space="preserve">
     <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;tabPage2.Parent" xml:space="preserve">
+  <data name="&gt;&gt;tabPageCMD.Parent" xml:space="preserve">
     <value>tabControl</value>
   </data>
-  <data name="&gt;&gt;tabPage2.ZOrder" xml:space="preserve">
-    <value>2</value>
+  <data name="&gt;&gt;tabPageCMD.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="comboBox_cmd_autorun.Items" xml:space="preserve">
     <value>chcp 936&amp;echo 写字楼里写字间，写字间里程序员； &amp; echo 程序人员写程序，又拿程序换酒钱。 &amp; echo 酒醒只在网上坐，酒醉还来网下眠； &amp; echo 酒醒只在网上坐，酒醉还来网下眠； &amp; echo 但愿老死电脑间，不愿鞠躬老板前； &amp; echo 奔驰宝马贵者趣，公交自行程序员。 &amp; echo 别人笑我忒疯癫，我笑自己命太贱； &amp; echo 不见满街漂亮妹，哪个归得程序员？ &amp;echo               _ooOoo_ &amp;echo              o8888888o &amp;echo              88\" . \"88 &amp;echo              (^| -_- ^|) &amp;echo              O\\ = /O &amp;echo             ____/`---'\\____ &amp;echo            .' \\\\^|   ^|// `. &amp;echo           / \\\\^|^|^| : ^|^|^|// \\ &amp;echo           / _^|^|^|^|^| -:- ^|^|^|^|^|- \\ &amp;echo           ^|  ^| \\\\\\ - /// ^|  ^| &amp;echo           ^| \\_^| ''\\---/'' ^|  ^| &amp;echo           \\ .-\\__ `-` ___/-. / &amp;echo          ___`. .' /--.--\\ `. . __ &amp;echo        .\"\" '《 `.___\\_《^|》_/___.' 》'\"\". &amp;echo        ^| ^| : `- \\`.;`\\ _ /`;.`/ - ` : ^| ^| &amp;echo        \\ \\ `-.  \\_ __\\ /__ _/  .-` / / &amp;echo     ======`-.____`-.___\\_____/___.-`____.-'====== &amp;echo               `=---=' &amp;echo     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ &amp; echo                   佛祖保佑    永无BUG</value>
@@ -6128,35 +8210,347 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;checkBox_cmd_autorun.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="tabPageCMD.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 36</value>
+  <data name="&gt;&gt;tabControl3.Name" xml:space="preserve">
+    <value>tabControl3</value>
   </data>
-  <data name="tabPageCMD.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
+  <data name="&gt;&gt;tabControl3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="tabPageCMD.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
+  <data name="&gt;&gt;tabControl3.Parent" xml:space="preserve">
+    <value>tabPage_Explorer</value>
   </data>
-  <data name="tabPageCMD.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1033, 801</value>
-  </data>
-  <data name="tabPageCMD.TabIndex" type="System.Int32, mscorlib">
+  <data name="&gt;&gt;tabControl3.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="tabPageCMD.Text" xml:space="preserve">
-    <value>命令提示符</value>
+  <data name="tabPage_Explorer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 36</value>
   </data>
-  <data name="&gt;&gt;tabPageCMD.Name" xml:space="preserve">
-    <value>tabPageCMD</value>
+  <data name="tabPage_Explorer.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
   </data>
-  <data name="&gt;&gt;tabPageCMD.Type" xml:space="preserve">
+  <data name="tabPage_Explorer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1033, 801</value>
+  </data>
+  <data name="tabPage_Explorer.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="tabPage_Explorer.Text" xml:space="preserve">
+    <value>主要功能</value>
+  </data>
+  <data name="&gt;&gt;tabPage_Explorer.Name" xml:space="preserve">
+    <value>tabPage_Explorer</value>
+  </data>
+  <data name="&gt;&gt;tabPage_Explorer.Type" xml:space="preserve">
     <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;tabPageCMD.Parent" xml:space="preserve">
+  <data name="&gt;&gt;tabPage_Explorer.Parent" xml:space="preserve">
     <value>tabControl</value>
   </data>
-  <data name="&gt;&gt;tabPageCMD.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;tabPage_Explorer.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.Name" xml:space="preserve">
+    <value>tabPage7</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.Parent" xml:space="preserve">
+    <value>tabControl3</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;tabPage8.Name" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;tabPage8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage8.Parent" xml:space="preserve">
+    <value>tabControl3</value>
+  </data>
+  <data name="&gt;&gt;tabPage8.ZOrder" xml:space="preserve">
     <value>1</value>
+  </data>
+  <data name="tabControl3.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="tabControl3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="tabControl3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1027, 795</value>
+  </data>
+  <data name="tabControl3.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;tabControl3.Name" xml:space="preserve">
+    <value>tabControl3</value>
+  </data>
+  <data name="&gt;&gt;tabControl3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabControl3.Parent" xml:space="preserve">
+    <value>tabPage_Explorer</value>
+  </data>
+  <data name="&gt;&gt;tabControl3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
+    <value>tabPage7</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tabPage7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 36</value>
+  </data>
+  <data name="tabPage7.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabPage7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1019, 755</value>
+  </data>
+  <data name="tabPage7.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="tabPage7.Text" xml:space="preserve">
+    <value>功能启用</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.Name" xml:space="preserve">
+    <value>tabPage7</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.Parent" xml:space="preserve">
+    <value>tabControl3</value>
+  </data>
+  <data name="&gt;&gt;tabPage7.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;button_Power_Reset.Name" xml:space="preserve">
+    <value>button_Power_Reset</value>
+  </data>
+  <data name="&gt;&gt;button_Power_Reset.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_Power_Reset.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;button_Power_Reset.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_ReLoad.Name" xml:space="preserve">
+    <value>button_PowerGUID_ReLoad</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_ReLoad.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_ReLoad.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_ReLoad.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Set.Name" xml:space="preserve">
+    <value>button_PowerGUID_Set</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Set.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Set.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Set.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Delete.Name" xml:space="preserve">
+    <value>button_PowerGUID_Delete</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Delete.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Delete.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;button_PowerGUID_Delete.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PowerGUID.Name" xml:space="preserve">
+    <value>comboBox_PowerGUID</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PowerGUID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PowerGUID.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;comboBox_PowerGUID.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;label15.Name" xml:space="preserve">
+    <value>label15</value>
+  </data>
+  <data name="&gt;&gt;label15.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label15.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;label15.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;label14.Name" xml:space="preserve">
+    <value>label14</value>
+  </data>
+  <data name="&gt;&gt;label14.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label14.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;label14.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;label13.Name" xml:space="preserve">
+    <value>label13</value>
+  </data>
+  <data name="&gt;&gt;label13.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label13.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;label13.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_3.Name" xml:space="preserve">
+    <value>radioButton_ActiveScheme_3</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_3.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_3.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_2.Name" xml:space="preserve">
+    <value>radioButton_ActiveScheme_2</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_2.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_2.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_1.Name" xml:space="preserve">
+    <value>radioButton_ActiveScheme_1</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_1.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_1.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_0.Name" xml:space="preserve">
+    <value>radioButton_ActiveScheme_0</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_0.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_0.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;radioButton_ActiveScheme_0.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;label12.Name" xml:space="preserve">
+    <value>label12</value>
+  </data>
+  <data name="&gt;&gt;label12.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label12.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;label12.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Disabled.Name" xml:space="preserve">
+    <value>button_UltimatePerformancePowerPlan_Disabled</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Disabled.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Disabled.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Disabled.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;label_UltimatePerformancePowerPlan.Name" xml:space="preserve">
+    <value>label_UltimatePerformancePowerPlan</value>
+  </data>
+  <data name="&gt;&gt;label_UltimatePerformancePowerPlan.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_UltimatePerformancePowerPlan.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;label_UltimatePerformancePowerPlan.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Enable.Name" xml:space="preserve">
+    <value>button_UltimatePerformancePowerPlan_Enable</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Enable.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Enable.Parent" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Enable.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 6</value>
+  </data>
+  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>618, 316</value>
+  </data>
+  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>电源计划</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
+    <value>groupBox1</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
+    <value>tabPage7</value>
+  </data>
+  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="button_Power_Reset.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 24pt</value>
@@ -6581,56 +8975,647 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;button_UltimatePerformancePowerPlan_Enable.ZOrder" xml:space="preserve">
     <value>15</value>
   </data>
-  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 6</value>
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.Name" xml:space="preserve">
+    <value>checkBox_RestorePassWordHashDeleteBackupHash</value>
   </data>
-  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>618, 316</value>
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;label2.Name" xml:space="preserve">
+    <value>label2</value>
+  </data>
+  <data name="&gt;&gt;label2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label2.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="groupBox1.Text" xml:space="preserve">
-    <value>电源计划</value>
+  <data name="&gt;&gt;textBox_PassWordHash.Name" xml:space="preserve">
+    <value>textBox_PassWordHash</value>
   </data>
-  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
-    <value>groupBox1</value>
+  <data name="&gt;&gt;textBox_PassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;textBox_PassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
   </data>
-  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
-    <value>tabPage7</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="tabPage7.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 36</value>
-  </data>
-  <data name="tabPage7.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage7.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1019, 755</value>
-  </data>
-  <data name="tabPage7.TabIndex" type="System.Int32, mscorlib">
+  <data name="&gt;&gt;textBox_PassWordHash.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="tabPage7.Text" xml:space="preserve">
-    <value>功能启用</value>
+  <data name="&gt;&gt;button_RestorePassWordHash.Name" xml:space="preserve">
+    <value>button_RestorePassWordHash</value>
   </data>
-  <data name="&gt;&gt;tabPage7.Name" xml:space="preserve">
-    <value>tabPage7</value>
+  <data name="&gt;&gt;button_RestorePassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;tabPage7.Type" xml:space="preserve">
+  <data name="&gt;&gt;button_RestorePassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_RestorePassWordHash.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.Name" xml:space="preserve">
+    <value>button_ClearPassWordHash</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.Name" xml:space="preserve">
+    <value>button_BackupPassWordHash</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;button_Password_UnlockUser.Name" xml:space="preserve">
+    <value>button_Password_UnlockUser</value>
+  </data>
+  <data name="&gt;&gt;button_Password_UnlockUser.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_Password_UnlockUser.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_Password_UnlockUser.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Password_UserEnabled.Name" xml:space="preserve">
+    <value>checkBox_Password_UserEnabled</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Password_UserEnabled.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Password_UserEnabled.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;checkBox_Password_UserEnabled.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;label29.Name" xml:space="preserve">
+    <value>label29</value>
+  </data>
+  <data name="&gt;&gt;label29.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label29.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label29.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;label30.Name" xml:space="preserve">
+    <value>label30</value>
+  </data>
+  <data name="&gt;&gt;label30.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label30.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label30.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutDuration.Name" xml:space="preserve">
+    <value>label_Password_LockoutDuration</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutDuration.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutDuration.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutDuration.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutThreshold.Name" xml:space="preserve">
+    <value>label_Password_LockoutThreshold</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutThreshold.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutThreshold.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LockoutThreshold.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordHistoryLength.Name" xml:space="preserve">
+    <value>label_Password_PasswordHistoryLength</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordHistoryLength.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordHistoryLength.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordHistoryLength.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MinPasswordAge.Name" xml:space="preserve">
+    <value>label_Password_MinPasswordAge</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MinPasswordAge.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MinPasswordAge.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MinPasswordAge.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MaxPasswordAge.Name" xml:space="preserve">
+    <value>label_Password_MaxPasswordAge</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MaxPasswordAge.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MaxPasswordAge.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_MaxPasswordAge.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;label28.Name" xml:space="preserve">
+    <value>label28</value>
+  </data>
+  <data name="&gt;&gt;label28.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label28.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label28.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadLogonCount.Name" xml:space="preserve">
+    <value>label_Password_BadLogonCount</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadLogonCount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadLogonCount.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadLogonCount.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadPasswordCount.Name" xml:space="preserve">
+    <value>label_Password_BadPasswordCount</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadPasswordCount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadPasswordCount.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_BadPasswordCount.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountLocked.Name" xml:space="preserve">
+    <value>label_Password_AccountLocked</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountLocked.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountLocked.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountLocked.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountEnabled.Name" xml:space="preserve">
+    <value>label_Password_AccountEnabled</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountEnabled.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountEnabled.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountEnabled.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;label25.Name" xml:space="preserve">
+    <value>label25</value>
+  </data>
+  <data name="&gt;&gt;label25.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label25.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label25.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordRequired.Name" xml:space="preserve">
+    <value>label_Password_PasswordRequired</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordRequired.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordRequired.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordRequired.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpired.Name" xml:space="preserve">
+    <value>label_Password_PasswordExpired</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpired.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpired.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpired.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserCannotChangePassword.Name" xml:space="preserve">
+    <value>label_Password_UserCannotChangePassword</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserCannotChangePassword.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserCannotChangePassword.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserCannotChangePassword.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordNeverExpires.Name" xml:space="preserve">
+    <value>label_Password_PasswordNeverExpires</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordNeverExpires.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordNeverExpires.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordNeverExpires.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="&gt;&gt;label22.Name" xml:space="preserve">
+    <value>label22</value>
+  </data>
+  <data name="&gt;&gt;label22.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label22.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label22.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="&gt;&gt;label_Password_Description.Name" xml:space="preserve">
+    <value>label_Password_Description</value>
+  </data>
+  <data name="&gt;&gt;label_Password_Description.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_Description.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_Description.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;label_Password_FullName.Name" xml:space="preserve">
+    <value>label_Password_FullName</value>
+  </data>
+  <data name="&gt;&gt;label_Password_FullName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_FullName.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_FullName.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserName.Name" xml:space="preserve">
+    <value>label_Password_UserName</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserName.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_UserName.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="&gt;&gt;label24.Name" xml:space="preserve">
+    <value>label24</value>
+  </data>
+  <data name="&gt;&gt;label24.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label24.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label24.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountExpirationDate.Name" xml:space="preserve">
+    <value>label_Password_AccountExpirationDate</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountExpirationDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountExpirationDate.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_AccountExpirationDate.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastBadLoginAttempt.Name" xml:space="preserve">
+    <value>label_Password_LastBadLoginAttempt</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastBadLoginAttempt.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastBadLoginAttempt.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastBadLoginAttempt.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastLogin.Name" xml:space="preserve">
+    <value>label_Password_LastLogin</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastLogin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastLogin.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastLogin.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpires.Name" xml:space="preserve">
+    <value>label_Password_PasswordExpires</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpires.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpires.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_PasswordExpires.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="&gt;&gt;checkBox_PasswordNeverExpires.Name" xml:space="preserve">
+    <value>checkBox_PasswordNeverExpires</value>
+  </data>
+  <data name="&gt;&gt;checkBox_PasswordNeverExpires.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_PasswordNeverExpires.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;checkBox_PasswordNeverExpires.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;button_ExpirePasswordNow.Name" xml:space="preserve">
+    <value>button_ExpirePasswordNow</value>
+  </data>
+  <data name="&gt;&gt;button_ExpirePasswordNow.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_ExpirePasswordNow.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_ExpirePasswordNow.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWord.Name" xml:space="preserve">
+    <value>textBox_PassWord</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWord.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWord.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWord.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="&gt;&gt;button_GetPasswordInfo.Name" xml:space="preserve">
+    <value>button_GetPasswordInfo</value>
+  </data>
+  <data name="&gt;&gt;button_GetPasswordInfo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_GetPasswordInfo.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_GetPasswordInfo.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWord.Name" xml:space="preserve">
+    <value>button_ClearPassWord</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWord.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWord.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWord.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastPasswordSet.Name" xml:space="preserve">
+    <value>label_Password_LastPasswordSet</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastPasswordSet.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastPasswordSet.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label_Password_LastPasswordSet.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <data name="&gt;&gt;label23.Name" xml:space="preserve">
+    <value>label23</value>
+  </data>
+  <data name="&gt;&gt;label23.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label23.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label23.ZOrder" xml:space="preserve">
+    <value>41</value>
+  </data>
+  <data name="&gt;&gt;button_SetPassWord.Name" xml:space="preserve">
+    <value>button_SetPassWord</value>
+  </data>
+  <data name="&gt;&gt;button_SetPassWord.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_SetPassWord.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_SetPassWord.ZOrder" xml:space="preserve">
+    <value>42</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UserName.Name" xml:space="preserve">
+    <value>comboBox_UserName</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UserName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UserName.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;comboBox_UserName.ZOrder" xml:space="preserve">
+    <value>43</value>
+  </data>
+  <data name="&gt;&gt;label17.Name" xml:space="preserve">
+    <value>label17</value>
+  </data>
+  <data name="&gt;&gt;label17.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label17.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label17.ZOrder" xml:space="preserve">
+    <value>44</value>
+  </data>
+  <data name="&gt;&gt;label18.Name" xml:space="preserve">
+    <value>label18</value>
+  </data>
+  <data name="&gt;&gt;label18.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label18.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label18.ZOrder" xml:space="preserve">
+    <value>45</value>
+  </data>
+  <data name="tabPage8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 36</value>
+  </data>
+  <data name="tabPage8.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabPage8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1019, 755</value>
+  </data>
+  <data name="tabPage8.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="tabPage8.Text" xml:space="preserve">
+    <value>用户功能</value>
+  </data>
+  <data name="&gt;&gt;tabPage8.Name" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;tabPage8.Type" xml:space="preserve">
     <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;tabPage7.Parent" xml:space="preserve">
+  <data name="&gt;&gt;tabPage8.Parent" xml:space="preserve">
     <value>tabControl3</value>
   </data>
-  <data name="&gt;&gt;tabPage7.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;tabPage8.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="checkBox_RestorePassWordHashDeleteBackupHash.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft YaHei UI, 16pt</value>
+  </data>
+  <data name="checkBox_RestorePassWordHashDeleteBackupHash.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkBox_RestorePassWordHashDeleteBackupHash.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 371</value>
+  </data>
+  <data name="checkBox_RestorePassWordHashDeleteBackupHash.Size" type="System.Drawing.Size, System.Drawing">
+    <value>276, 50</value>
+  </data>
+  <data name="checkBox_RestorePassWordHashDeleteBackupHash.TabIndex" type="System.Int32, mscorlib">
+    <value>64</value>
+  </data>
+  <data name="checkBox_RestorePassWordHashDeleteBackupHash.Text" xml:space="preserve">
+    <value>还原删除备份数据</value>
+  </data>
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.Name" xml:space="preserve">
+    <value>checkBox_RestorePassWordHashDeleteBackupHash</value>
+  </data>
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;checkBox_RestorePassWordHashDeleteBackupHash.ZOrder" xml:space="preserve">
     <value>0</value>
+  </data>
+  <data name="label2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft YaHei UI, 12pt, style=Bold</value>
+  </data>
+  <data name="label2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 426</value>
+  </data>
+  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>276, 33</value>
+  </data>
+  <data name="label2.TabIndex" type="System.Int32, mscorlib">
+    <value>63</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>其他操作</value>
+  </data>
+  <data name="label2.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;label2.Name" xml:space="preserve">
+    <value>label2</value>
+  </data>
+  <data name="&gt;&gt;label2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label2.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="textBox_PassWordHash.Location" type="System.Drawing.Point, System.Drawing">
     <value>6, 332</value>
@@ -6651,7 +9636,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;textBox_PassWordHash.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="button_RestorePassWordHash.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -6681,7 +9666,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_RestorePassWordHash.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -6714,7 +9699,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="button_ClearPassWordHash.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -6744,7 +9729,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_ClearPassWordHash.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>5</value>
   </data>
   <data name="button_BackupPassWordHash.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -6774,13 +9759,13 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_BackupPassWordHash.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="button_Password_UnlockUser.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="button_Password_UnlockUser.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 431</value>
+    <value>6, 519</value>
   </data>
   <data name="button_Password_UnlockUser.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -6801,13 +9786,13 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_Password_UnlockUser.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>7</value>
   </data>
   <data name="checkBox_Password_UserEnabled.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="checkBox_Password_UserEnabled.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 548</value>
+    <value>6, 631</value>
   </data>
   <data name="checkBox_Password_UserEnabled.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -6828,7 +9813,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;checkBox_Password_UserEnabled.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>8</value>
   </data>
   <data name="label29.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6852,7 +9837,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label29.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>9</value>
   </data>
   <data name="label30.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6876,7 +9861,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label30.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>10</value>
   </data>
   <data name="label_Password_LockoutDuration.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6903,7 +9888,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LockoutDuration.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>11</value>
   </data>
   <data name="label_Password_LockoutThreshold.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6930,7 +9915,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LockoutThreshold.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>12</value>
   </data>
   <data name="label_Password_PasswordHistoryLength.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6957,7 +9942,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordHistoryLength.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>13</value>
   </data>
   <data name="label_Password_MinPasswordAge.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6984,7 +9969,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_MinPasswordAge.ZOrder" xml:space="preserve">
-    <value>12</value>
+    <value>14</value>
   </data>
   <data name="label_Password_MaxPasswordAge.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7011,7 +9996,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_MaxPasswordAge.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>15</value>
   </data>
   <data name="label28.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7041,7 +10026,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label28.ZOrder" xml:space="preserve">
-    <value>14</value>
+    <value>16</value>
   </data>
   <data name="label_Password_BadLogonCount.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7068,7 +10053,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_BadLogonCount.ZOrder" xml:space="preserve">
-    <value>15</value>
+    <value>17</value>
   </data>
   <data name="label_Password_BadPasswordCount.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7095,7 +10080,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_BadPasswordCount.ZOrder" xml:space="preserve">
-    <value>16</value>
+    <value>18</value>
   </data>
   <data name="label_Password_AccountLocked.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7122,7 +10107,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_AccountLocked.ZOrder" xml:space="preserve">
-    <value>17</value>
+    <value>19</value>
   </data>
   <data name="label_Password_AccountEnabled.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7149,7 +10134,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_AccountEnabled.ZOrder" xml:space="preserve">
-    <value>18</value>
+    <value>20</value>
   </data>
   <data name="label25.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7179,7 +10164,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label25.ZOrder" xml:space="preserve">
-    <value>19</value>
+    <value>21</value>
   </data>
   <data name="label_Password_PasswordRequired.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7206,7 +10191,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordRequired.ZOrder" xml:space="preserve">
-    <value>20</value>
+    <value>22</value>
   </data>
   <data name="label_Password_PasswordExpired.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7233,7 +10218,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordExpired.ZOrder" xml:space="preserve">
-    <value>21</value>
+    <value>23</value>
   </data>
   <data name="label_Password_UserCannotChangePassword.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7260,7 +10245,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_UserCannotChangePassword.ZOrder" xml:space="preserve">
-    <value>22</value>
+    <value>24</value>
   </data>
   <data name="label_Password_PasswordNeverExpires.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7287,7 +10272,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordNeverExpires.ZOrder" xml:space="preserve">
-    <value>23</value>
+    <value>25</value>
   </data>
   <data name="label22.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7317,7 +10302,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label22.ZOrder" xml:space="preserve">
-    <value>24</value>
+    <value>26</value>
   </data>
   <data name="label_Password_Description.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7344,7 +10329,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_Description.ZOrder" xml:space="preserve">
-    <value>25</value>
+    <value>27</value>
   </data>
   <data name="label_Password_FullName.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7371,7 +10356,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_FullName.ZOrder" xml:space="preserve">
-    <value>26</value>
+    <value>28</value>
   </data>
   <data name="label_Password_UserName.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7398,7 +10383,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_UserName.ZOrder" xml:space="preserve">
-    <value>27</value>
+    <value>29</value>
   </data>
   <data name="label24.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7428,7 +10413,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label24.ZOrder" xml:space="preserve">
-    <value>28</value>
+    <value>30</value>
   </data>
   <data name="label_Password_AccountExpirationDate.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7455,7 +10440,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_AccountExpirationDate.ZOrder" xml:space="preserve">
-    <value>29</value>
+    <value>31</value>
   </data>
   <data name="label_Password_LastBadLoginAttempt.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7482,7 +10467,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LastBadLoginAttempt.ZOrder" xml:space="preserve">
-    <value>30</value>
+    <value>32</value>
   </data>
   <data name="label_Password_LastLogin.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7509,7 +10494,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LastLogin.ZOrder" xml:space="preserve">
-    <value>31</value>
+    <value>33</value>
   </data>
   <data name="label_Password_PasswordExpires.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7536,13 +10521,13 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordExpires.ZOrder" xml:space="preserve">
-    <value>32</value>
+    <value>34</value>
   </data>
   <data name="checkBox_PasswordNeverExpires.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="checkBox_PasswordNeverExpires.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 492</value>
+    <value>6, 575</value>
   </data>
   <data name="checkBox_PasswordNeverExpires.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -7563,13 +10548,13 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;checkBox_PasswordNeverExpires.ZOrder" xml:space="preserve">
-    <value>33</value>
+    <value>35</value>
   </data>
   <data name="button_ExpirePasswordNow.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="button_ExpirePasswordNow.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 375</value>
+    <value>6, 463</value>
   </data>
   <data name="button_ExpirePasswordNow.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -7590,7 +10575,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_ExpirePasswordNow.ZOrder" xml:space="preserve">
-    <value>34</value>
+    <value>36</value>
   </data>
   <data name="textBox_PassWord.Location" type="System.Drawing.Point, System.Drawing">
     <value>6, 145</value>
@@ -7611,7 +10596,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;textBox_PassWord.ZOrder" xml:space="preserve">
-    <value>35</value>
+    <value>37</value>
   </data>
   <data name="button_GetPasswordInfo.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7638,7 +10623,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_GetPasswordInfo.ZOrder" xml:space="preserve">
-    <value>36</value>
+    <value>38</value>
   </data>
   <data name="button_ClearPassWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -7665,7 +10650,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_ClearPassWord.ZOrder" xml:space="preserve">
-    <value>37</value>
+    <value>39</value>
   </data>
   <data name="label_Password_LastPasswordSet.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7692,7 +10677,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LastPasswordSet.ZOrder" xml:space="preserve">
-    <value>38</value>
+    <value>40</value>
   </data>
   <data name="label23.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7722,7 +10707,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label23.ZOrder" xml:space="preserve">
-    <value>39</value>
+    <value>41</value>
   </data>
   <data name="button_SetPassWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -7749,7 +10734,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_SetPassWord.ZOrder" xml:space="preserve">
-    <value>40</value>
+    <value>42</value>
   </data>
   <data name="comboBox_UserName.Location" type="System.Drawing.Point, System.Drawing">
     <value>101, 6</value>
@@ -7770,7 +10755,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;comboBox_UserName.ZOrder" xml:space="preserve">
-    <value>41</value>
+    <value>43</value>
   </data>
   <data name="label17.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -7797,7 +10782,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label17.ZOrder" xml:space="preserve">
-    <value>42</value>
+    <value>44</value>
   </data>
   <data name="label18.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7827,85 +10812,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label18.ZOrder" xml:space="preserve">
-    <value>43</value>
-  </data>
-  <data name="tabPage8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 36</value>
-  </data>
-  <data name="tabPage8.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage8.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1019, 755</value>
-  </data>
-  <data name="tabPage8.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="tabPage8.Text" xml:space="preserve">
-    <value>用户功能</value>
-  </data>
-  <data name="&gt;&gt;tabPage8.Name" xml:space="preserve">
-    <value>tabPage8</value>
-  </data>
-  <data name="&gt;&gt;tabPage8.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabPage8.Parent" xml:space="preserve">
-    <value>tabControl3</value>
-  </data>
-  <data name="&gt;&gt;tabPage8.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="tabControl3.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
-  </data>
-  <data name="tabControl3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
-  </data>
-  <data name="tabControl3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1027, 795</value>
-  </data>
-  <data name="tabControl3.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;tabControl3.Name" xml:space="preserve">
-    <value>tabControl3</value>
-  </data>
-  <data name="&gt;&gt;tabControl3.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabControl3.Parent" xml:space="preserve">
-    <value>tabPage_Explorer</value>
-  </data>
-  <data name="&gt;&gt;tabControl3.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="tabPage_Explorer.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 36</value>
-  </data>
-  <data name="tabPage_Explorer.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage_Explorer.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1033, 801</value>
-  </data>
-  <data name="tabPage_Explorer.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
-  </data>
-  <data name="tabPage_Explorer.Text" xml:space="preserve">
-    <value>主要功能</value>
-  </data>
-  <data name="&gt;&gt;tabPage_Explorer.Name" xml:space="preserve">
-    <value>tabPage_Explorer</value>
-  </data>
-  <data name="&gt;&gt;tabPage_Explorer.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabPage_Explorer.Parent" xml:space="preserve">
-    <value>tabControl</value>
-  </data>
-  <data name="&gt;&gt;tabPage_Explorer.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>45</value>
   </data>
   <data name="tabControl.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
