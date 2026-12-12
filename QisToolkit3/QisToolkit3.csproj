@@ -42,6 +42,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="DSInternals.DataStore" Version="7.2.0" />
+    <PackageReference Include="DSInternals.SAM" Version="7.2.0" />
     <PackageReference Include="Microsoft.PowerShell.SDK" Version="7.5.2" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <PackageReference Include="System.DirectoryServices.AccountManagement" Version="10.0.8" />

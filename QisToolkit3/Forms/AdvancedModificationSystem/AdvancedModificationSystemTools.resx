@@ -6632,11 +6632,155 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
   <data name="&gt;&gt;tabPage7.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="textBox_PassWordHash.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 332</value>
+  </data>
+  <data name="textBox_PassWordHash.Size" type="System.Drawing.Size, System.Drawing">
+    <value>276, 33</value>
+  </data>
+  <data name="textBox_PassWordHash.TabIndex" type="System.Int32, mscorlib">
+    <value>62</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWordHash.Name" xml:space="preserve">
+    <value>textBox_PassWordHash</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;textBox_PassWordHash.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="button_RestorePassWordHash.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft YaHei UI, 16pt</value>
+  </data>
+  <data name="button_RestorePassWordHash.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="button_RestorePassWordHash.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 276</value>
+  </data>
+  <data name="button_RestorePassWordHash.Size" type="System.Drawing.Size, System.Drawing">
+    <value>276, 50</value>
+  </data>
+  <data name="button_RestorePassWordHash.TabIndex" type="System.Int32, mscorlib">
+    <value>61</value>
+  </data>
+  <data name="button_RestorePassWordHash.Text" xml:space="preserve">
+    <value>还原密码哈希</value>
+  </data>
+  <data name="&gt;&gt;button_RestorePassWordHash.Name" xml:space="preserve">
+    <value>button_RestorePassWordHash</value>
+  </data>
+  <data name="&gt;&gt;button_RestorePassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_RestorePassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_RestorePassWordHash.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft YaHei UI, 12pt, style=Bold</value>
+  </data>
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 183</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>276, 33</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>60</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>密码哈希</value>
+  </data>
+  <data name="label1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="button_ClearPassWordHash.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft YaHei UI, 16pt</value>
+  </data>
+  <data name="button_ClearPassWordHash.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="button_ClearPassWordHash.Location" type="System.Drawing.Point, System.Drawing">
+    <value>147, 220</value>
+  </data>
+  <data name="button_ClearPassWordHash.Size" type="System.Drawing.Size, System.Drawing">
+    <value>135, 50</value>
+  </data>
+  <data name="button_ClearPassWordHash.TabIndex" type="System.Int32, mscorlib">
+    <value>59</value>
+  </data>
+  <data name="button_ClearPassWordHash.Text" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.Name" xml:space="preserve">
+    <value>button_ClearPassWordHash</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_ClearPassWordHash.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="button_BackupPassWordHash.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft YaHei UI, 16pt</value>
+  </data>
+  <data name="button_BackupPassWordHash.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="button_BackupPassWordHash.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 220</value>
+  </data>
+  <data name="button_BackupPassWordHash.Size" type="System.Drawing.Size, System.Drawing">
+    <value>135, 50</value>
+  </data>
+  <data name="button_BackupPassWordHash.TabIndex" type="System.Int32, mscorlib">
+    <value>58</value>
+  </data>
+  <data name="button_BackupPassWordHash.Text" xml:space="preserve">
+    <value>备份</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.Name" xml:space="preserve">
+    <value>button_BackupPassWordHash</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.Parent" xml:space="preserve">
+    <value>tabPage8</value>
+  </data>
+  <data name="&gt;&gt;button_BackupPassWordHash.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
   <data name="button_Password_UnlockUser.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="button_Password_UnlockUser.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 240</value>
+    <value>6, 431</value>
   </data>
   <data name="button_Password_UnlockUser.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -6657,13 +6801,13 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_Password_UnlockUser.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>5</value>
   </data>
   <data name="checkBox_Password_UserEnabled.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="checkBox_Password_UserEnabled.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 352</value>
+    <value>6, 548</value>
   </data>
   <data name="checkBox_Password_UserEnabled.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -6684,7 +6828,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;checkBox_Password_UserEnabled.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>6</value>
   </data>
   <data name="label29.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6708,7 +6852,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label29.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>7</value>
   </data>
   <data name="label30.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6732,7 +6876,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label30.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>8</value>
   </data>
   <data name="label_Password_LockoutDuration.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6759,7 +6903,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LockoutDuration.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>9</value>
   </data>
   <data name="label_Password_LockoutThreshold.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6786,7 +6930,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LockoutThreshold.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>10</value>
   </data>
   <data name="label_Password_PasswordHistoryLength.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6813,7 +6957,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordHistoryLength.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>11</value>
   </data>
   <data name="label_Password_MinPasswordAge.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6840,7 +6984,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_MinPasswordAge.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>12</value>
   </data>
   <data name="label_Password_MaxPasswordAge.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6867,7 +7011,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_MaxPasswordAge.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>13</value>
   </data>
   <data name="label28.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -6897,7 +7041,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label28.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>14</value>
   </data>
   <data name="label_Password_BadLogonCount.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6924,7 +7068,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_BadLogonCount.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>15</value>
   </data>
   <data name="label_Password_BadPasswordCount.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6951,7 +7095,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_BadPasswordCount.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>16</value>
   </data>
   <data name="label_Password_AccountLocked.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -6978,7 +7122,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_AccountLocked.ZOrder" xml:space="preserve">
-    <value>12</value>
+    <value>17</value>
   </data>
   <data name="label_Password_AccountEnabled.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7005,7 +7149,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_AccountEnabled.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>18</value>
   </data>
   <data name="label25.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7035,7 +7179,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label25.ZOrder" xml:space="preserve">
-    <value>14</value>
+    <value>19</value>
   </data>
   <data name="label_Password_PasswordRequired.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7062,7 +7206,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordRequired.ZOrder" xml:space="preserve">
-    <value>15</value>
+    <value>20</value>
   </data>
   <data name="label_Password_PasswordExpired.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7089,7 +7233,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordExpired.ZOrder" xml:space="preserve">
-    <value>16</value>
+    <value>21</value>
   </data>
   <data name="label_Password_UserCannotChangePassword.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7116,7 +7260,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_UserCannotChangePassword.ZOrder" xml:space="preserve">
-    <value>17</value>
+    <value>22</value>
   </data>
   <data name="label_Password_PasswordNeverExpires.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7143,7 +7287,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordNeverExpires.ZOrder" xml:space="preserve">
-    <value>18</value>
+    <value>23</value>
   </data>
   <data name="label22.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7173,7 +7317,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label22.ZOrder" xml:space="preserve">
-    <value>19</value>
+    <value>24</value>
   </data>
   <data name="label_Password_Description.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7200,7 +7344,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_Description.ZOrder" xml:space="preserve">
-    <value>20</value>
+    <value>25</value>
   </data>
   <data name="label_Password_FullName.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7227,7 +7371,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_FullName.ZOrder" xml:space="preserve">
-    <value>21</value>
+    <value>26</value>
   </data>
   <data name="label_Password_UserName.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7254,7 +7398,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_UserName.ZOrder" xml:space="preserve">
-    <value>22</value>
+    <value>27</value>
   </data>
   <data name="label24.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7284,7 +7428,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label24.ZOrder" xml:space="preserve">
-    <value>23</value>
+    <value>28</value>
   </data>
   <data name="label_Password_AccountExpirationDate.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7311,7 +7455,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_AccountExpirationDate.ZOrder" xml:space="preserve">
-    <value>24</value>
+    <value>29</value>
   </data>
   <data name="label_Password_LastBadLoginAttempt.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7338,7 +7482,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LastBadLoginAttempt.ZOrder" xml:space="preserve">
-    <value>25</value>
+    <value>30</value>
   </data>
   <data name="label_Password_LastLogin.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7365,7 +7509,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LastLogin.ZOrder" xml:space="preserve">
-    <value>26</value>
+    <value>31</value>
   </data>
   <data name="label_Password_PasswordExpires.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7392,13 +7536,13 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_PasswordExpires.ZOrder" xml:space="preserve">
-    <value>27</value>
+    <value>32</value>
   </data>
   <data name="checkBox_PasswordNeverExpires.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="checkBox_PasswordNeverExpires.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 296</value>
+    <value>6, 492</value>
   </data>
   <data name="checkBox_PasswordNeverExpires.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -7419,13 +7563,13 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;checkBox_PasswordNeverExpires.ZOrder" xml:space="preserve">
-    <value>28</value>
+    <value>33</value>
   </data>
   <data name="button_ExpirePasswordNow.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
   </data>
   <data name="button_ExpirePasswordNow.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 184</value>
+    <value>6, 375</value>
   </data>
   <data name="button_ExpirePasswordNow.Size" type="System.Drawing.Size, System.Drawing">
     <value>276, 50</value>
@@ -7446,7 +7590,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_ExpirePasswordNow.ZOrder" xml:space="preserve">
-    <value>29</value>
+    <value>34</value>
   </data>
   <data name="textBox_PassWord.Location" type="System.Drawing.Point, System.Drawing">
     <value>6, 145</value>
@@ -7467,7 +7611,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;textBox_PassWord.ZOrder" xml:space="preserve">
-    <value>30</value>
+    <value>35</value>
   </data>
   <data name="button_GetPasswordInfo.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7494,7 +7638,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_GetPasswordInfo.ZOrder" xml:space="preserve">
-    <value>31</value>
+    <value>36</value>
   </data>
   <data name="button_ClearPassWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -7521,7 +7665,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_ClearPassWord.ZOrder" xml:space="preserve">
-    <value>32</value>
+    <value>37</value>
   </data>
   <data name="label_Password_LastPasswordSet.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt</value>
@@ -7548,7 +7692,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label_Password_LastPasswordSet.ZOrder" xml:space="preserve">
-    <value>33</value>
+    <value>38</value>
   </data>
   <data name="label23.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7578,7 +7722,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label23.ZOrder" xml:space="preserve">
-    <value>34</value>
+    <value>39</value>
   </data>
   <data name="button_SetPassWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 16pt</value>
@@ -7605,7 +7749,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;button_SetPassWord.ZOrder" xml:space="preserve">
-    <value>35</value>
+    <value>40</value>
   </data>
   <data name="comboBox_UserName.Location" type="System.Drawing.Point, System.Drawing">
     <value>101, 6</value>
@@ -7626,7 +7770,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;comboBox_UserName.ZOrder" xml:space="preserve">
-    <value>36</value>
+    <value>41</value>
   </data>
   <data name="label17.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -7653,7 +7797,7 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label17.ZOrder" xml:space="preserve">
-    <value>37</value>
+    <value>42</value>
   </data>
   <data name="label18.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft YaHei UI, 12pt, style=Bold</value>
@@ -7683,16 +7827,16 @@ LegalNoticeCaption和LegalNoticeText是两个用于自定义用户登录时显�
     <value>tabPage8</value>
   </data>
   <data name="&gt;&gt;label18.ZOrder" xml:space="preserve">
-    <value>38</value>
+    <value>43</value>
   </data>
   <data name="tabPage8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 29</value>
+    <value>4, 36</value>
   </data>
   <data name="tabPage8.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 3, 3, 3</value>
   </data>
   <data name="tabPage8.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1019, 762</value>
+    <value>1019, 755</value>
   </data>
   <data name="tabPage8.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>

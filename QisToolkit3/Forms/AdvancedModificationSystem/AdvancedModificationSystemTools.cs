@@ -1,5 +1,6 @@
 ﻿using Microsoft.VisualBasic.ApplicationServices;
 using Microsoft.Win32;
+using QisToolkit3.Forms.AdvancedModificationSystem;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -27,6 +28,8 @@ namespace QisToolkit3.Forms
         private bool Loading = true;
         private RegistryKey RegPoliciesExplorer_registry = Registry.LocalMachine;
         private PasswordInfo passwordInfo = new PasswordInfo();
+        private string _backupNtHashForCurrentUser = null;
+        private string _currentHashOperationUser = null;
         private string _machineName;
 
         public AdvancedModificationSystemTools()
@@ -3258,6 +3261,136 @@ namespace QisToolkit3.Forms
                 );
         }
 
+        private void button_BackupPassWordHash_Click(object sender, EventArgs e)
+        {
+            string userName = comboBox_UserName.Text.Trim();
+            if (string.IsNullOrWhiteSpace(userName))
+            {
+                MessageBox.Show("请先选择要操作的用户。", "提示", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            _currentHashOperationUser = userName;
+            Application.DoEvents(); // 简单更新UI
+
+            var hash = PasswordHashBackupHelper.BackupNtHash(userName);
+
+            if (hash == null)
+            {
+                _backupNtHashForCurrentUser = null;
+                textBox_PassWordHash.Text = "备份失败";
+                MessageBox.Show("备份哈希失败，请查看日志中的具体错误。", "错误",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            _backupNtHashForCurrentUser = hash;
+            textBox_PassWordHash.Text = hash; // 仅用于显示，提醒操作员
+
+            // 强制操作员将哈希保存到程序外部
+            Clipboard.SetText(hash);
+            textBox_PassWordHash.Text = "哈希已备份，等待确认";
+            MessageBox.Show(
+                $"用户 【{userName}】 的原始 NT 哈希已备份，并已复制到剪贴板：\n\n{hash}\n\n" +
+                "⚠️ **请务必立即将其粘贴到受控的加密笔记或密码管理器中保存！**\n" +
+                "程序关闭或重启后，内存中的备份将永久丢失。\n\n" +
+                "确认哈希已保存到外部后，才能继续执行【临时清除密码】。",
+                "备份成功 - 请立即保存哈希",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Warning
+            );
+        }
+
+        private void button_RestorePassWordHash_Click(object sender, EventArgs e)
+        {
+            if (_currentHashOperationUser == null || _currentHashOperationUser != comboBox_UserName.Text.Trim())
+            {
+                MessageBox.Show("请先选择并备份要还原的用户。", "提示", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            string userName = _currentHashOperationUser;
+            string hashToRestore = _backupNtHashForCurrentUser;
+
+            // 如果内存中的备份丢失，尝试从界面上的文本框读取（操作员手动粘贴）
+            if (string.IsNullOrWhiteSpace(hashToRestore))
+            {
+                hashToRestore = textBox_PassWordHash.Text.Trim();
+                if (string.IsNullOrWhiteSpace(hashToRestore))
+                {
+                    MessageBox.Show("内存中没有备份的哈希。\n" +
+                                    "如果你之前将哈希保存在了外部，请将其粘贴到【哈希备份】文本框中，然后再点击还原。",
+                        "需要原始哈希", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    return;
+                }
+            }
+
+            if (MessageBox.Show($"即将将用户 【{userName}】 的密码哈希还原为备份的原始值。\n\n确认继续？",
+                    "确认还原", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
+            {
+                return;
+            }
+
+            Application.DoEvents();
+
+            if (PasswordHashBackupHelper.RestoreNtHash(userName, hashToRestore))
+            {
+                _backupNtHashForCurrentUser = null;
+                _currentHashOperationUser = null;
+                textBox_PassWordHash.Text = string.Empty;
+                textBox_PassWordHash.ReadOnly = true;
+                MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。",
+                    "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            else
+            {
+                textBox_PassWordHash.Text = "还原失败 - 请立即手动处理";
+                MessageBox.Show("还原哈希失败！请立即检查日志，并使用外部保存的哈希通过其他方式手动恢复。",
+                    "严重错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void button_ClearPassWordHash_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(_backupNtHashForCurrentUser) ||
+                _currentHashOperationUser != comboBox_UserName.Text.Trim())
+            {
+                MessageBox.Show("请先为当前选中的用户成功执行【备份当前哈希】，并确认哈希已保存到外部。",
+                    "需要先备份", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            string userName = _currentHashOperationUser;
+
+            // 双重确认
+            if (MessageBox.Show(
+                $"即将将用户 【{userName}】 的密码哈希替换为空密码哈希。\n\n" +
+                "在此期间，该账户可以**无密码登录**。\n" +
+                "请再次确认：你**已经**将原始哈希保存到了程序之外的安全位置。\n\n" +
+                "确认继续执行清除操作？",
+                "高风险操作 - 最终确认",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Warning) != DialogResult.Yes)
+            {
+                return;
+            }
+
+            Application.DoEvents();
+
+            if (PasswordHashBackupHelper.ClearNtHash(userName))
+            {
+                textBox_PassWordHash.ReadOnly = false; // 允许操作员手动将哈希粘贴回来（如果内存丢失）
+                MessageBox.Show($"用户 【{userName}】 的密码哈希已临时清除。\n\n" +
+                                "现在可以使用无密码方式登录。\n" +
+                                "完成维护后，请立即点击【3. 还原原始密码】。",
+                    "清除成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            else
+            {
+                MessageBox.Show("清除哈希失败，请查看日志。", "错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
         private void checkBox_Password_UserEnabled_CheckedChanged(object sender, EventArgs e)
         {
             if (Loading) return;
@@ -3359,6 +3492,34 @@ namespace QisToolkit3.Forms
             {
                 MessageBoxERROR(ex);
             }
+        }
+
+        private void comboBox_UserName_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            // 如果之前有未完成的操作，给出警告
+            if (_currentHashOperationUser != null &&
+                _currentHashOperationUser != comboBox_UserName.Text.Trim() &&
+                !string.IsNullOrWhiteSpace(_backupNtHashForCurrentUser))
+            {
+                var result = MessageBox.Show(
+                    $"你还有未完成的哈希操作（用户：{_currentHashOperationUser}）。\n" +
+                    "切换用户将清空内存中的备份哈希，可能导致无法还原。\n\n" +
+                    "确认切换用户？",
+                    "未完成的操作", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+
+                if (result != DialogResult.Yes)
+                {
+                    // 恢复原来的选择（简单处理，实际中可能需要更精细的UI控制）
+                    comboBox_UserName.SelectedItem = _currentHashOperationUser;
+                    return;
+                }
+            }
+
+            // 重置状态
+            _backupNtHashForCurrentUser = null;
+            _currentHashOperationUser = null;
+            textBox_PassWordHash.Text = string.Empty;
+            textBox_PassWordHash.ReadOnly = true;
         }
     }
 }

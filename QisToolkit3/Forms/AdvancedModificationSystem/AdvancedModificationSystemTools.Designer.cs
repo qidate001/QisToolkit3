@@ -248,6 +248,11 @@
             label_UltimatePerformancePowerPlan = new Label();
             button_UltimatePerformancePowerPlan_Enable = new Button();
             tabPage8 = new TabPage();
+            textBox_PassWordHash = new TextBox();
+            button_RestorePassWordHash = new Button();
+            label1 = new Label();
+            button_ClearPassWordHash = new Button();
+            button_BackupPassWordHash = new Button();
             button_Password_UnlockUser = new Button();
             checkBox_Password_UserEnabled = new CheckBox();
             label29 = new Label();
@@ -1909,6 +1914,11 @@
             // 
             // tabPage8
             // 
+            tabPage8.Controls.Add(textBox_PassWordHash);
+            tabPage8.Controls.Add(button_RestorePassWordHash);
+            tabPage8.Controls.Add(label1);
+            tabPage8.Controls.Add(button_ClearPassWordHash);
+            tabPage8.Controls.Add(button_BackupPassWordHash);
             tabPage8.Controls.Add(button_Password_UnlockUser);
             tabPage8.Controls.Add(checkBox_Password_UserEnabled);
             tabPage8.Controls.Add(label29);
@@ -1951,6 +1961,38 @@
             resources.ApplyResources(tabPage8, "tabPage8");
             tabPage8.Name = "tabPage8";
             tabPage8.UseVisualStyleBackColor = true;
+            // 
+            // textBox_PassWordHash
+            // 
+            resources.ApplyResources(textBox_PassWordHash, "textBox_PassWordHash");
+            textBox_PassWordHash.Name = "textBox_PassWordHash";
+            // 
+            // button_RestorePassWordHash
+            // 
+            resources.ApplyResources(button_RestorePassWordHash, "button_RestorePassWordHash");
+            button_RestorePassWordHash.Name = "button_RestorePassWordHash";
+            button_RestorePassWordHash.UseVisualStyleBackColor = true;
+            button_RestorePassWordHash.Click += button_RestorePassWordHash_Click;
+            // 
+            // label1
+            // 
+            label1.BackColor = Color.FromArgb(224, 224, 224);
+            resources.ApplyResources(label1, "label1");
+            label1.Name = "label1";
+            // 
+            // button_ClearPassWordHash
+            // 
+            resources.ApplyResources(button_ClearPassWordHash, "button_ClearPassWordHash");
+            button_ClearPassWordHash.Name = "button_ClearPassWordHash";
+            button_ClearPassWordHash.UseVisualStyleBackColor = true;
+            button_ClearPassWordHash.Click += button_ClearPassWordHash_Click;
+            // 
+            // button_BackupPassWordHash
+            // 
+            resources.ApplyResources(button_BackupPassWordHash, "button_BackupPassWordHash");
+            button_BackupPassWordHash.Name = "button_BackupPassWordHash";
+            button_BackupPassWordHash.UseVisualStyleBackColor = true;
+            button_BackupPassWordHash.Click += button_BackupPassWordHash_Click;
             // 
             // button_Password_UnlockUser
             // 
@@ -2181,6 +2223,7 @@
             comboBox_UserName.FormattingEnabled = true;
             resources.ApplyResources(comboBox_UserName, "comboBox_UserName");
             comboBox_UserName.Name = "comboBox_UserName";
+            comboBox_UserName.SelectedIndexChanged += comboBox_UserName_SelectedIndexChanged;
             // 
             // label17
             // 
@@ -2500,5 +2543,10 @@
         private Label label_ReleaseId;
         private ComboBox comboBox_ReleaseId;
         private Button button_ReleaseId;
+        private Label label1;
+        private Button button_ClearPassWordHash;
+        private Button button_BackupPassWordHash;
+        private Button button_RestorePassWordHash;
+        private TextBox textBox_PassWordHash;
     }
 }
