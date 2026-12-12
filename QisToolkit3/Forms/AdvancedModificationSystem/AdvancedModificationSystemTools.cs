@@ -3306,23 +3306,80 @@ namespace QisToolkit3.Forms
             string userName = comboBox_UserName.Text.Trim();
             if (string.IsNullOrWhiteSpace(userName)) return;
 
-            string hashToRestore = _backupNtHashForCurrentUser;
+            // 1. 获取三个来源的哈希，并统一转为大写、去除空格
+            string memoryHash = _backupNtHashForCurrentUser?.Trim().ToUpperInvariant();
+            string fileHash = PasswordHashBackupHelper.GetBackupHashFromDisk(userName)?.Trim().ToUpperInvariant();
+            string textHash = textBox_PassWordHash.Text.Trim().ToUpperInvariant();
 
-            // 如果内存中没有，尝试从本地文件读取
-            if (string.IsNullOrWhiteSpace(hashToRestore))
-            {
-                hashToRestore = PasswordHashBackupHelper.GetBackupHashFromDisk(userName);
-            }
+            // 确保长度是 32 位（合法的 NT 哈希长度）才算有效
+            if (memoryHash?.Length != 32) memoryHash = null;
+            if (fileHash?.Length != 32) fileHash = null;
+            if (textHash?.Length != 32) textHash = null;
 
-            // 如果内存中的备份丢失，尝试从界面上的文本框读取（操作员手动粘贴）
-            if (string.IsNullOrWhiteSpace(hashToRestore))
+            // 2. 收集去重后的有效哈希
+            var validHashes = new HashSet<string>();
+            if (memoryHash != null) validHashes.Add(memoryHash);
+            if (fileHash != null) validHashes.Add(fileHash);
+            if (textHash != null) validHashes.Add(textHash);
+
+            // 如果全空，提示用户
+            if (validHashes.Count == 0)
             {
-                MessageBox.Show("内存和本地文件中均未找到该用户的备份哈希。\n如果你之前保存过，请手动粘贴到【哈希备份】文本框中再点击还原。",
+                MessageBox.Show("内存、本地配置文件和界面文本框中均未找到有效的备份哈希。\n如果你之前保存过，请将其粘贴到文本框中再点击还原。",
                     "找不到备份哈希", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
-            if (MessageBox.Show($"即将将用户 【{userName}】 的密码哈希还原为备份的原始值。\n\n确认继续？",
+            string hashToRestore = null;
+
+            // 3. 处理哈希值：如果只有一个（或全一致），直接用；如果有冲突，让用户选
+            if (validHashes.Count == 1)
+            {
+                hashToRestore = validHashes.First();
+            }
+            else
+            {
+                // 存在冲突，构建提示信息
+                string promptMsg = $"发现用户 【{userName}】 存在不一致的备份哈希：\n\n";
+                if (memoryHash != null) promptMsg += $"[内存记录] {memoryHash}\n";
+                if (fileHash != null) promptMsg += $"[本地文件] {fileHash}\n";
+                if (textHash != null) promptMsg += $"[界面文本框] {textHash}\n";
+                promptMsg += "\n请确认你要使用哪一个哈希进行还原？\n\n";
+
+                // 根据不同的冲突组合，决定按钮的对应关系
+                if (fileHash != null && textHash != null)
+                {
+                    promptMsg += "点击【是】使用 本地文件 中的哈希\n点击【否】使用 界面文本框 中的哈希";
+                    var result = MessageBox.Show(promptMsg, "哈希冲突 - 请选择来源", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Warning);
+                    if (result == DialogResult.Yes) hashToRestore = fileHash;
+                    else if (result == DialogResult.No) hashToRestore = textHash;
+                    else return;
+                }
+                else if(memoryHash != null && fileHash != null)
+                {
+                    promptMsg += "点击【是】使用 本地文件 中的哈希\n点击【否】使用 内存 中的哈希";
+                    var result = MessageBox.Show(promptMsg, "哈希冲突 - 请选择来源", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Warning);
+                    if (result == DialogResult.Yes) hashToRestore = fileHash;
+                    else if (result == DialogResult.No) hashToRestore = memoryHash;
+                    else return; // Cancel 退出
+                }
+                else if (memoryHash != null && textHash != null)
+                {
+                    promptMsg += "点击【是】使用 内存 中的哈希\n点击【否】使用 界面文本框 中的哈希";
+                    var result = MessageBox.Show(promptMsg, "哈希冲突 - 请选择来源", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Warning);
+                    if (result == DialogResult.Yes) hashToRestore = memoryHash;
+                    else if (result == DialogResult.No) hashToRestore = textHash;
+                    else return;
+                }
+                else
+                {
+                    // 兜底逻辑，理论上不会走到这里
+                    hashToRestore = validHashes.First();
+                }
+            }
+
+            // 4. 最后确认还原
+            if (MessageBox.Show($"即将将用户 【{userName}】 的密码哈希还原为：\n\n{hashToRestore}\n\n确认继续？",
                     "确认还原", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
             {
                 return;
@@ -3330,20 +3387,24 @@ namespace QisToolkit3.Forms
 
             Application.DoEvents();
 
+            // 5. 执行还原
             if (PasswordHashBackupHelper.RestoreNtHash(userName, hashToRestore))
             {
+                // 还原成功后，清理内存和界面状态
                 _backupNtHashForCurrentUser = null;
                 _currentHashOperationUser = null;
                 textBox_PassWordHash.Text = string.Empty;
 
-                // 还原成功后，删除本地的持久化备份，防止敏感信息长期留存在硬盘上
+                // 删除本地的持久化备份，防止敏感信息长期留存在硬盘上
                 PasswordHashBackupHelper.DeleteBackupHashFromDisk(userName);
 
-                MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。", "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。\n\n哈希来源已安全清理。",
+                    "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             else
             {
-                MessageBox.Show("还原哈希失败！请检查日志，你可以使用保存的哈希值手动恢复。", "严重错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("还原哈希失败！请检查日志，你可以使用保存的哈希值通过其他方式手动恢复。",
+                    "严重错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
