@@ -9,16 +9,17 @@ using System.Management;
 using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Security.Principal;
-using System.Text;
-using System.Text.RegularExpressions;
-using System.Windows.Forms;
 using System.ServiceProcess;
+using System.Text;
+using System.Text.Json;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using System.Windows.Forms;
 using static Qi;
 using static System.Net.WebRequestMethods;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.TaskbarClock;
-using System.Threading.Tasks;
 
 public class Qi
 {
@@ -39,6 +40,8 @@ public class Qi
         public static string owner = GetProcessOwner(processId);
         public static bool isSystem = owner.Equals(@"SYSTEM\NT AUTHORITY", StringComparison.OrdinalIgnoreCase);
 
+        public static string PythonPath = "python";
+        public static string SecretsDumpPath = "secretsdump.py";
 
         public static string Language = "";
         public static string Version = "2.4.0.0";
@@ -47,36 +50,85 @@ public class Qi
         public static bool UseMinSudoDLL = true;
         public static int LocalApiServerPort = 18888;
 
+        public class QisAppConfig
+        {
+            public bool DarkMode { get; set; }
+            public bool ComputerNoviceMode { get; set; }
+            public bool FilesOperation_AutomaticallyPopUpTheOpenFileWindow { get; set; }
+            public bool ToolsOperation_UseChineseName { get; set; }
+            public bool ToolsProcessingTools_TopMost { get; set; }
+            public bool UseMinSudoDLL { get; set; }
+            public int LocalApiServerPort { get; set; }
+            public string PythonPath { get; set; } = "python";
+            public string SecretsDumpPath { get; set; } = "secretsdump.py";
+        }
+
         public static void SaveDatas()
         {
-            Directory.CreateDirectory(@"C:\QiAppDatas\Datas\QisToolkit3\");
-            using StreamWriter writer = new StreamWriter(@"C:\QiAppDatas\Datas\QisToolkit3\Options.qidata");
+            try
+            {
+                Directory.CreateDirectory(@$"{actualDirectory}\Datas\");
+                string filePath = @$"{actualDirectory}\Datas\Options.json";
 
-            writer.WriteLine(DarkMode);
-            writer.WriteLine(ComputerNoviceMode);
-            writer.WriteLine(FilesOperation_AutomaticallyPopUpTheOpenFileWindow);
-            writer.WriteLine(ToolsOperation_UseChineseName);
-            writer.WriteLine(ToolsProcessingTools_TopMost);
-            writer.WriteLine(UseMinSudoDLL);
-            writer.WriteLine(LocalApiServerPort);
+                // 将静态变量封装成对象
+                var config = new QisAppConfig
+                {
+                    DarkMode = DarkMode,
+                    ComputerNoviceMode = ComputerNoviceMode,
+                    FilesOperation_AutomaticallyPopUpTheOpenFileWindow = FilesOperation_AutomaticallyPopUpTheOpenFileWindow,
+                    ToolsOperation_UseChineseName = ToolsOperation_UseChineseName,
+                    ToolsProcessingTools_TopMost = ToolsProcessingTools_TopMost,
+                    UseMinSudoDLL = UseMinSudoDLL,
+                    LocalApiServerPort = LocalApiServerPort,
+                    PythonPath = PythonPath,
+                    SecretsDumpPath = SecretsDumpPath
+                };
+
+                // 序列化为 JSON（WriteIndented 让其缩进，方便用户直接打开查看和手动修改）
+                string json = JsonSerializer.Serialize(config, new JsonSerializerOptions { WriteIndented = true });
+                System.IO.File.WriteAllText(filePath, json);
+            }
+            catch (Exception ex)
+            {
+                // 记录保存失败日志
+                Log.Err($"保存数据失败：{ex.Message}");
+            }
         }
 
         public static void LoadDatas()
         {
+            string filePath = @$"{actualDirectory}\Datas\Options.json";
             try
             {
-                if (System.IO.File.Exists(@"C:\QiAppDatas\Datas\QisToolkit3\Options.qidata"))
+                if (System.IO.File.Exists(filePath))
                 {
-                    using StreamReader reader = new StreamReader(@"C:\QiAppDatas\Datas\QisToolkit3\Options.qidata");
-                    string line;
+                    string json = System.IO.File.ReadAllText(filePath);
 
-                    if ((line = reader.ReadLine()) != null) DarkMode = StrToBool(line);
-                    if ((line = reader.ReadLine()) != null) ComputerNoviceMode = StrToBool(line);
-                    if ((line = reader.ReadLine()) != null) FilesOperation_AutomaticallyPopUpTheOpenFileWindow = StrToBool(line);
-                    if ((line = reader.ReadLine()) != null) ToolsOperation_UseChineseName = StrToBool(line);
-                    if ((line = reader.ReadLine()) != null) ToolsProcessingTools_TopMost = StrToBool(line);
-                    if ((line = reader.ReadLine()) != null) UseMinSudoDLL = StrToBool(line);
-                    if ((line = reader.ReadLine()) != null) LocalApiServerPort = StrToInt(line);
+                    // 为了兼容旧版纯文本配置，简单判断一下文件开头是不是 "{"
+                    if (json.TrimStart().StartsWith("{"))
+                    {
+                        var config = JsonSerializer.Deserialize<QisAppConfig>(json);
+                        if (config != null)
+                        {
+                            DarkMode = config.DarkMode;
+                            ComputerNoviceMode = config.ComputerNoviceMode;
+                            FilesOperation_AutomaticallyPopUpTheOpenFileWindow = config.FilesOperation_AutomaticallyPopUpTheOpenFileWindow;
+                            ToolsOperation_UseChineseName = config.ToolsOperation_UseChineseName;
+                            ToolsProcessingTools_TopMost = config.ToolsProcessingTools_TopMost;
+                            UseMinSudoDLL = config.UseMinSudoDLL;
+                            LocalApiServerPort = config.LocalApiServerPort;
+
+                            // 读取路径（如果旧配置里没有，或者为 null，则使用默认值）
+                            PythonPath = string.IsNullOrWhiteSpace(config.PythonPath) ? "python" : config.PythonPath;
+                            SecretsDumpPath = string.IsNullOrWhiteSpace(config.SecretsDumpPath) ? "secretsdump.py" : config.SecretsDumpPath;
+                        }
+                    }
+                    else
+                    {
+                        // 如果检测到是旧版的纯文本格式，这里为了稳妥，可以提示用户需要重新配置，或者走旧版解析
+                        Log.Info("检测到旧版配置文件，将自动覆盖为新的 JSON 格式。");
+                        // 建议这里什么都不读，直接让用户在界面上重新点一次保存即可
+                    }
                 }
                 Log.Info($"加载数据完成。");
             }

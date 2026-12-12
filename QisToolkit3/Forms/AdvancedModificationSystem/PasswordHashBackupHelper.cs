@@ -1,10 +1,12 @@
-﻿using DSInternals.SAM;
-using DSInternals.DataStore;
+﻿using DSInternals.DataStore;
+using DSInternals.SAM;
+using Microsoft.Win32;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.DirectoryServices.ActiveDirectory;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -19,6 +21,71 @@ namespace QisToolkit3.Forms.AdvancedModificationSystem
         // 空密码的 NTLM 哈希（32 个十六进制字符 = 16 字节）
         private const string EmptyNtHashHex = "31D6CFE0D16AE931B73C59D7E0C089C0";
 
+        // 在 PasswordHashBackupHelper 类中添加 P/Invoke 声明和启用方法
+        [DllImport("advapi32.dll", SetLastError = true)]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        static extern bool OpenProcessToken(IntPtr ProcessHandle, UInt32 DesiredAccess, out IntPtr TokenHandle);
+
+        [DllImport("advapi32.dll", SetLastError = true)]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        static extern bool AdjustTokenPrivileges(IntPtr TokenHandle, [MarshalAs(UnmanagedType.Bool)] bool DisableAllPrivileges, ref TOKEN_PRIVILEGES NewState, UInt32 Zero, IntPtr Null1, IntPtr Null2);
+
+        [DllImport("kernel32.dll", SetLastError = true)]
+        static extern IntPtr GetCurrentProcess();
+
+        [StructLayout(LayoutKind.Sequential, Pack = 1)]
+        struct TOKEN_PRIVILEGES
+        {
+            public UInt32 PrivilegeCount;
+            public LUID Luid;
+            public UInt32 Attributes;
+        }
+
+        [StructLayout(LayoutKind.Sequential)]
+        struct LUID
+        {
+            public UInt32 LowPart;
+            public Int32 HighPart;
+        }
+
+        [DllImport("advapi32.dll", SetLastError = true, CharSet = CharSet.Auto)]
+        static extern bool LookupPrivilegeValue(string lpSystemName, string lpName, out LUID lpLuid);
+
+        private static void EnableBackupPrivilege()
+        {
+            try
+            {
+                if (!OpenProcessToken(GetCurrentProcess(), 0x0020 | 0x0008, out IntPtr tokenHandle)) // TOKEN_ADJUST_PRIVILEGES | TOKEN_QUERY
+                    throw new Exception($"OpenProcessToken failed: {Marshal.GetLastWin32Error()}");
+
+                if (!LookupPrivilegeValue(null, "SeBackupPrivilege", out LUID luid))
+                    throw new Exception($"LookupPrivilegeValue failed: {Marshal.GetLastWin32Error()}");
+
+                TOKEN_PRIVILEGES tp = new TOKEN_PRIVILEGES
+                {
+                    PrivilegeCount = 1,
+                    Luid = luid,
+                    Attributes = 0x00000002 // SE_PRIVILEGE_ENABLED
+                };
+
+                if (!AdjustTokenPrivileges(tokenHandle, false, ref tp, 0, IntPtr.Zero, IntPtr.Zero))
+                    throw new Exception($"AdjustTokenPrivileges failed: {Marshal.GetLastWin32Error()}");
+
+                // 关闭令牌句柄
+                CloseHandle(tokenHandle);
+                Log.Info("[PassWord] SeBackupPrivilege 已成功启用。");
+            }
+            catch (Exception ex)
+            {
+                Log.Err($"[PassWord] 启用 SeBackupPrivilege 失败: {ex.Message}");
+                throw; // 如果无法启用，后续 reg save 必然失败，直接抛出中断流程
+            }
+        }
+
+        [DllImport("kernel32.dll", SetLastError = true)]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        static extern bool CloseHandle(IntPtr hObject);
+
         /// <summary>
         /// 备份指定用户的当前 NTLM 哈希，返回十六进制字符串。
         /// 返回 null 表示失败（用户不存在或无法读取哈希）。
@@ -30,6 +97,8 @@ namespace QisToolkit3.Forms.AdvancedModificationSystem
 
             try
             {
+                EnableBackupPrivilege();
+
                 string tempDir = Path.GetTempPath();
                 tempSamPath = Path.Combine(tempDir, $"SAM_{Guid.NewGuid()}.hive");
                 tempSystemPath = Path.Combine(tempDir, $"SYSTEM_{Guid.NewGuid()}.hive");
@@ -62,10 +131,19 @@ namespace QisToolkit3.Forms.AdvancedModificationSystem
 
         private static string ExtractHashViaSecretsDump(string samPath, string systemPath, string targetUser)
         {
+            // 使用用户配置的路径，并用引号包裹（防止路径中有空格）
+            // FileName 如果带空格，ProcessStartInfo 会自动处理，不需要加引号
+            string exePath = Qi.QisToolkit3_Datas.PythonPath;
+
+            // Arguments 中的脚本路径要加引号
+            string scriptPath = $"\"{Qi.QisToolkit3_Datas.SecretsDumpPath}\"";
+
+            Log.Info($"[PassWord] 尝试执行: {exePath} {scriptPath}");
+
             var psi = new ProcessStartInfo
             {
-                FileName = "python", // 或者 "py"，取决于你的 Python 安装方式
-                Arguments = $"secretsdump.py -sam \"{samPath}\" -system \"{systemPath}\" LOCAL",
+                FileName = exePath,
+                Arguments = $"{scriptPath} -sam \"{samPath}\" -system \"{systemPath}\" LOCAL",
                 RedirectStandardOutput = true,
                 RedirectStandardError = true,
                 UseShellExecute = false,
@@ -143,10 +221,10 @@ namespace QisToolkit3.Forms.AdvancedModificationSystem
                 byte[] emptyHash = Convert.FromHexString(EmptyNtHashHex);
 
                 using var samServer = new SamServer(Environment.MachineName);
-                using var domain = samServer.OpenDomain("Builtin");
+                using var domain = samServer.OpenDomain(Environment.MachineName);
                 using var user = domain.OpenUser(userName);
 
-                user.SetPasswordHash(emptyHash); // 核心：直接注入空哈希
+                user.SetPasswordHash(emptyHash);
                 Log.Info($"[PassWord] 已将用户 {userName} 的 NT 哈希临时替换为空密码哈希。");
                 return true;
             }
@@ -174,10 +252,10 @@ namespace QisToolkit3.Forms.AdvancedModificationSystem
                 byte[] originalHash = Convert.FromHexString(originalHashHex);
 
                 using var samServer = new SamServer(Environment.MachineName);
-                using var domain = samServer.OpenDomain("Builtin");
+                using var domain = samServer.OpenDomain(Environment.MachineName);
                 using var user = domain.OpenUser(userName);
 
-                user.SetPasswordHash(originalHash); // 写回原始哈希
+                user.SetPasswordHash(originalHash);
                 Log.Info($"[PassWord] 已将用户 {userName} 的 NT 哈希还原为备份值。");
                 return true;
             }
@@ -186,6 +264,85 @@ namespace QisToolkit3.Forms.AdvancedModificationSystem
                 Log.Err($"[PassWord] 还原哈希失败: {ex.Message}");
                 return false;
             }
+        }
+
+        private static string FindPythonPath()
+        {
+            // 1. 尝试从注册表 App Paths 查找 (适用于官方安装包)
+            string appPath = GetAppPathFromRegistry("python.exe");
+            if (!string.IsNullOrEmpty(appPath) && File.Exists(appPath)) return appPath;
+
+            // 2. 尝试从 PythonCore 注册表项查找
+            string regPath = GetPythonFromPythonCoreRegistry();
+            if (!string.IsNullOrEmpty(regPath) && File.Exists(regPath)) return regPath;
+
+            // 3. 尝试从系统环境变量 PATH 中查找
+            string pathEnv = Environment.GetEnvironmentVariable("PATH");
+            if (!string.IsNullOrEmpty(pathEnv))
+            {
+                foreach (var path in pathEnv.Split(';'))
+                {
+                    if (string.IsNullOrWhiteSpace(path)) continue;
+                    try
+                    {
+                        string fullPath = Path.Combine(path.Trim(), "python.exe");
+                        if (File.Exists(fullPath)) return fullPath;
+                    }
+                    catch { /* 忽略无效路径 */ }
+                }
+            }
+
+            // 4. 尝试常见默认安装路径 (兜底)
+            string[] commonPaths = new[]
+            {
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Programs\Python\Python311\python.exe"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Programs\Python\Python310\python.exe"),
+                @"C:\Python311\python.exe",
+                @"C:\Python310\python.exe"
+            };
+            foreach (var p in commonPaths)
+            {
+                if (File.Exists(p)) return p;
+            }
+
+            return "python"; // 如果都找不到，返回默认的 "python"，让系统去尝试
+        }
+
+        // 辅助方法：查 App Paths
+        private static string GetAppPathFromRegistry(string exeName)
+        {
+            try
+            {
+                using var key = Registry.LocalMachine.OpenSubKey($@"SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\{exeName}");
+                return key?.GetValue(null)?.ToString()?.Trim('"');
+            }
+            catch { return null; }
+        }
+
+        // 辅助方法：查 Python 安装注册表
+        private static string GetPythonFromPythonCoreRegistry()
+        {
+            try
+            {
+                using var key = Registry.LocalMachine.OpenSubKey(@"SOFTWARE\Python\PythonCore");
+                if (key != null)
+                {
+                    // 获取最新版本（通常是排序后的最后一个）
+                    var versions = key.GetSubKeyNames().OrderByDescending(v => v).ToList();
+                    foreach (var version in versions)
+                    {
+                        using var installPathKey = key.OpenSubKey($@"{version}\InstallPath");
+                        string path = installPathKey?.GetValue(null)?.ToString();
+                        if (!string.IsNullOrEmpty(path))
+                        {
+                            string exePath = Path.Combine(path, "python.exe");
+                            if (File.Exists(exePath)) return exePath;
+                        }
+                    }
+                }
+            }
+            catch { /* 忽略 */ }
+            return null;
         }
     }
 }
