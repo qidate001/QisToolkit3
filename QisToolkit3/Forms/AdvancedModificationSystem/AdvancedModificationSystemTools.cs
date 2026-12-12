@@ -3286,12 +3286,12 @@ namespace QisToolkit3.Forms
 
             _backupNtHashForCurrentUser = hash;
             textBox_PassWordHash.Text = hash; // 仅用于显示，提醒操作员
+            try { Clipboard.SetText(hash); } catch { } // 尝试复制到剪切板
+            PasswordHashBackupHelper.SaveBackupHashToDisk(userName, hash); // 保存到硬盘
 
             // 强制操作员将哈希保存到程序外部
-            Clipboard.SetText(hash);
-            textBox_PassWordHash.Text = "哈希已备份，等待确认";
             MessageBox.Show(
-                $"用户 【{userName}】 的原始 NT 哈希已备份，并已复制到剪贴板：\n\n{hash}\n\n" +
+                $"用户 【{userName}】 的原始 NT 哈希已备份\n\n{hash}\n\n" +
                 "⚠️ **请务必立即将其粘贴到受控的加密笔记或密码管理器中保存！**\n" +
                 "程序关闭或重启后，内存中的备份将永久丢失。\n\n" +
                 "确认哈希已保存到外部后，才能继续执行【临时清除密码】。",
@@ -3303,26 +3303,23 @@ namespace QisToolkit3.Forms
 
         private void button_RestorePassWordHash_Click(object sender, EventArgs e)
         {
-            if (_currentHashOperationUser == null || _currentHashOperationUser != comboBox_UserName.Text.Trim())
-            {
-                MessageBox.Show("请先选择并备份要还原的用户。", "提示", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
+            string userName = comboBox_UserName.Text.Trim();
+            if (string.IsNullOrWhiteSpace(userName)) return;
 
-            string userName = _currentHashOperationUser;
             string hashToRestore = _backupNtHashForCurrentUser;
+
+            // 如果内存中没有，尝试从本地文件读取
+            if (string.IsNullOrWhiteSpace(hashToRestore))
+            {
+                hashToRestore = PasswordHashBackupHelper.GetBackupHashFromDisk(userName);
+            }
 
             // 如果内存中的备份丢失，尝试从界面上的文本框读取（操作员手动粘贴）
             if (string.IsNullOrWhiteSpace(hashToRestore))
             {
-                hashToRestore = textBox_PassWordHash.Text.Trim();
-                if (string.IsNullOrWhiteSpace(hashToRestore))
-                {
-                    MessageBox.Show("内存中没有备份的哈希。\n" +
-                                    "如果你之前将哈希保存在了外部，请将其粘贴到【哈希备份】文本框中，然后再点击还原。",
-                        "需要原始哈希", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    return;
-                }
+                MessageBox.Show("内存和本地文件中均未找到该用户的备份哈希。\n如果你之前保存过，请手动粘贴到【哈希备份】文本框中再点击还原。",
+                    "找不到备份哈希", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
             }
 
             if (MessageBox.Show($"即将将用户 【{userName}】 的密码哈希还原为备份的原始值。\n\n确认继续？",
@@ -3338,15 +3335,15 @@ namespace QisToolkit3.Forms
                 _backupNtHashForCurrentUser = null;
                 _currentHashOperationUser = null;
                 textBox_PassWordHash.Text = string.Empty;
-                textBox_PassWordHash.ReadOnly = true;
-                MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。",
-                    "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                // 还原成功后，删除本地的持久化备份，防止敏感信息长期留存在硬盘上
+                PasswordHashBackupHelper.DeleteBackupHashFromDisk(userName);
+
+                MessageBox.Show($"用户 【{userName}】 的密码哈希已还原，原始密码恢复生效。", "还原成功", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             else
             {
-                textBox_PassWordHash.Text = "还原失败 - 请立即手动处理";
-                MessageBox.Show("还原哈希失败！请立即检查日志，并使用外部保存的哈希通过其他方式手动恢复。",
-                    "严重错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("还原哈希失败！请检查日志，你可以使用保存的哈希值手动恢复。", "严重错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

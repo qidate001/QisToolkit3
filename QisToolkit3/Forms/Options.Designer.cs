@@ -44,13 +44,16 @@
             button_System = new Button();
             tabPageFilesOperation = new TabPage();
             checkBoxFilesOperation_AutomaticallyPopUpTheOpenFileWindow = new CheckBox();
-            tabPage1 = new TabPage();
-            tabPage2 = new TabPage();
             tabPageToolsOperation = new TabPage();
             checkBoxToolsProcessingTools_TopMost = new CheckBox();
             checkBoxToolsOperation_UseChineseName = new CheckBox();
-            tabPage4 = new TabPage();
-            tabPage5 = new TabPage();
+            tabPage1 = new TabPage();
+            button_AutoGetSecretsDumpPath = new Button();
+            comboBox_SecretsDumpPath = new ComboBox();
+            label_SecretsDumpPath = new Label();
+            button_AutoGetPythonPath = new Button();
+            comboBox_PythonPath = new ComboBox();
+            label_PythonPath = new Label();
             tabPage3 = new TabPage();
             label7 = new Label();
             label6 = new Label();
@@ -69,6 +72,7 @@
             tabPageHead.SuspendLayout();
             tabPageFilesOperation.SuspendLayout();
             tabPageToolsOperation.SuspendLayout();
+            tabPage1.SuspendLayout();
             tabPage3.SuspendLayout();
             SuspendLayout();
             // 
@@ -76,11 +80,8 @@
             // 
             tabControlOptions.Controls.Add(tabPageHead);
             tabControlOptions.Controls.Add(tabPageFilesOperation);
-            tabControlOptions.Controls.Add(tabPage1);
-            tabControlOptions.Controls.Add(tabPage2);
             tabControlOptions.Controls.Add(tabPageToolsOperation);
-            tabControlOptions.Controls.Add(tabPage4);
-            tabControlOptions.Controls.Add(tabPage5);
+            tabControlOptions.Controls.Add(tabPage1);
             tabControlOptions.Controls.Add(tabPage3);
             resources.ApplyResources(tabControlOptions, "tabControlOptions");
             tabControlOptions.Name = "tabControlOptions";
@@ -203,18 +204,6 @@
             checkBoxFilesOperation_AutomaticallyPopUpTheOpenFileWindow.UseVisualStyleBackColor = true;
             checkBoxFilesOperation_AutomaticallyPopUpTheOpenFileWindow.CheckedChanged += checkBoxFilesOperation_AutomaticallyPopUpTheOpenFileWindow_CheckedChanged;
             // 
-            // tabPage1
-            // 
-            resources.ApplyResources(tabPage1, "tabPage1");
-            tabPage1.Name = "tabPage1";
-            tabPage1.UseVisualStyleBackColor = true;
-            // 
-            // tabPage2
-            // 
-            resources.ApplyResources(tabPage2, "tabPage2");
-            tabPage2.Name = "tabPage2";
-            tabPage2.UseVisualStyleBackColor = true;
-            // 
             // tabPageToolsOperation
             // 
             tabPageToolsOperation.Controls.Add(checkBoxToolsProcessingTools_TopMost);
@@ -241,17 +230,57 @@
             checkBoxToolsOperation_UseChineseName.UseVisualStyleBackColor = true;
             checkBoxToolsOperation_UseChineseName.CheckedChanged += checkBoxToolsOperation_UseChineseName_CheckedChanged;
             // 
-            // tabPage4
+            // tabPage1
             // 
-            resources.ApplyResources(tabPage4, "tabPage4");
-            tabPage4.Name = "tabPage4";
-            tabPage4.UseVisualStyleBackColor = true;
+            tabPage1.Controls.Add(button_AutoGetSecretsDumpPath);
+            tabPage1.Controls.Add(comboBox_SecretsDumpPath);
+            tabPage1.Controls.Add(label_SecretsDumpPath);
+            tabPage1.Controls.Add(button_AutoGetPythonPath);
+            tabPage1.Controls.Add(comboBox_PythonPath);
+            tabPage1.Controls.Add(label_PythonPath);
+            resources.ApplyResources(tabPage1, "tabPage1");
+            tabPage1.Name = "tabPage1";
+            tabPage1.UseVisualStyleBackColor = true;
             // 
-            // tabPage5
+            // button_AutoGetSecretsDumpPath
             // 
-            resources.ApplyResources(tabPage5, "tabPage5");
-            tabPage5.Name = "tabPage5";
-            tabPage5.UseVisualStyleBackColor = true;
+            resources.ApplyResources(button_AutoGetSecretsDumpPath, "button_AutoGetSecretsDumpPath");
+            button_AutoGetSecretsDumpPath.Name = "button_AutoGetSecretsDumpPath";
+            button_AutoGetSecretsDumpPath.UseVisualStyleBackColor = true;
+            button_AutoGetSecretsDumpPath.Click += button_AutoGetSecretsDumpPath_Click;
+            // 
+            // comboBox_SecretsDumpPath
+            // 
+            comboBox_SecretsDumpPath.FormattingEnabled = true;
+            resources.ApplyResources(comboBox_SecretsDumpPath, "comboBox_SecretsDumpPath");
+            comboBox_SecretsDumpPath.Name = "comboBox_SecretsDumpPath";
+            comboBox_SecretsDumpPath.TextChanged += comboBox_SecretsDumpPath_TextChanged;
+            // 
+            // label_SecretsDumpPath
+            // 
+            label_SecretsDumpPath.BackColor = SystemColors.ControlLight;
+            resources.ApplyResources(label_SecretsDumpPath, "label_SecretsDumpPath");
+            label_SecretsDumpPath.Name = "label_SecretsDumpPath";
+            // 
+            // button_AutoGetPythonPath
+            // 
+            resources.ApplyResources(button_AutoGetPythonPath, "button_AutoGetPythonPath");
+            button_AutoGetPythonPath.Name = "button_AutoGetPythonPath";
+            button_AutoGetPythonPath.UseVisualStyleBackColor = true;
+            button_AutoGetPythonPath.Click += button_AutoGetPythonPath_Click;
+            // 
+            // comboBox_PythonPath
+            // 
+            comboBox_PythonPath.FormattingEnabled = true;
+            resources.ApplyResources(comboBox_PythonPath, "comboBox_PythonPath");
+            comboBox_PythonPath.Name = "comboBox_PythonPath";
+            comboBox_PythonPath.TextChanged += comboBox_PythonPath_TextChanged;
+            // 
+            // label_PythonPath
+            // 
+            label_PythonPath.BackColor = SystemColors.ControlLight;
+            resources.ApplyResources(label_PythonPath, "label_PythonPath");
+            label_PythonPath.Name = "label_PythonPath";
             // 
             // tabPage3
             // 
@@ -374,6 +403,7 @@
             tabPageFilesOperation.PerformLayout();
             tabPageToolsOperation.ResumeLayout(false);
             tabPageToolsOperation.PerformLayout();
+            tabPage1.ResumeLayout(false);
             tabPage3.ResumeLayout(false);
             tabPage3.PerformLayout();
             ResumeLayout(false);
@@ -384,11 +414,7 @@
         private TabControl tabControlOptions;
         private TabPage tabPageFilesOperation;
         private CheckBox checkBoxFilesOperation_AutomaticallyPopUpTheOpenFileWindow;
-        private TabPage tabPage1;
-        private TabPage tabPage2;
         private TabPage tabPageToolsOperation;
-        private TabPage tabPage4;
-        private TabPage tabPage5;
         private CheckBox checkBoxToolsOperation_UseChineseName;
         private CheckBox checkBoxToolsProcessingTools_TopMost;
         private TabPage tabPageHead;
@@ -417,5 +443,12 @@
         private Button button_Gmail;
         private Label label7;
         private Label label6;
+        private TabPage tabPage1;
+        private Label label_PythonPath;
+        private ComboBox comboBox_PythonPath;
+        private Button button_AutoGetPythonPath;
+        private ComboBox comboBox_SecretsDumpPath;
+        private Label label_SecretsDumpPath;
+        private Button button_AutoGetSecretsDumpPath;
     }
 }

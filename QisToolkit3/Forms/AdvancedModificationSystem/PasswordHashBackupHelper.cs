@@ -8,6 +8,7 @@ using System.DirectoryServices.ActiveDirectory;
 using System.Linq;
 using System.Runtime.InteropServices;
 using System.Text;
+using System.Text.Json;
 using System.Threading.Tasks;
 
 namespace QisToolkit3.Forms.AdvancedModificationSystem
@@ -266,83 +267,72 @@ namespace QisToolkit3.Forms.AdvancedModificationSystem
             }
         }
 
-        private static string FindPythonPath()
-        {
-            // 1. 尝试从注册表 App Paths 查找 (适用于官方安装包)
-            string appPath = GetAppPathFromRegistry("python.exe");
-            if (!string.IsNullOrEmpty(appPath) && File.Exists(appPath)) return appPath;
+        // 定义备份文件的路径
+        private static string GetBackupFilePath() => Path.Combine(Qi.QisToolkit3_Datas.actualDirectory, "Datas", "UsersPassWordHashBackups.json");
 
-            // 2. 尝试从 PythonCore 注册表项查找
-            string regPath = GetPythonFromPythonCoreRegistry();
-            if (!string.IsNullOrEmpty(regPath) && File.Exists(regPath)) return regPath;
-
-            // 3. 尝试从系统环境变量 PATH 中查找
-            string pathEnv = Environment.GetEnvironmentVariable("PATH");
-            if (!string.IsNullOrEmpty(pathEnv))
-            {
-                foreach (var path in pathEnv.Split(';'))
-                {
-                    if (string.IsNullOrWhiteSpace(path)) continue;
-                    try
-                    {
-                        string fullPath = Path.Combine(path.Trim(), "python.exe");
-                        if (File.Exists(fullPath)) return fullPath;
-                    }
-                    catch { /* 忽略无效路径 */ }
-                }
-            }
-
-            // 4. 尝试常见默认安装路径 (兜底)
-            string[] commonPaths = new[]
-            {
-                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Programs\Python\Python311\python.exe"),
-                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Programs\Python\Python310\python.exe"),
-                @"C:\Python311\python.exe",
-                @"C:\Python310\python.exe"
-            };
-            foreach (var p in commonPaths)
-            {
-                if (File.Exists(p)) return p;
-            }
-
-            return "python"; // 如果都找不到，返回默认的 "python"，让系统去尝试
-        }
-
-        // 辅助方法：查 App Paths
-        private static string GetAppPathFromRegistry(string exeName)
+        /// <summary>
+        /// 将备份的哈希持久化保存到本地 JSON 文件
+        /// </summary>
+        public static void SaveBackupHashToDisk(string userName, string hash)
         {
             try
             {
-                using var key = Registry.LocalMachine.OpenSubKey($@"SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\{exeName}");
-                return key?.GetValue(null)?.ToString()?.Trim('"');
+                var dict = LoadAllBackupsFromDisk();
+                dict[userName] = hash; // 覆盖或添加
+
+                Directory.CreateDirectory(Path.GetDirectoryName(GetBackupFilePath())!);
+                string json = JsonSerializer.Serialize(dict, new JsonSerializerOptions { WriteIndented = true });
+                File.WriteAllText(GetBackupFilePath(), json);
+                Log.Info($"[PassWord] 已将 {userName} 的哈希持久化保存到本地。");
             }
-            catch { return null; }
+            catch (Exception ex)
+            {
+                Log.Err($"[PassWord] 持久化保存哈希失败: {ex.Message}");
+            }
         }
 
-        // 辅助方法：查 Python 安装注册表
-        private static string GetPythonFromPythonCoreRegistry()
+        /// <summary>
+        /// 从本地 JSON 文件中读取指定用户的哈希
+        /// </summary>
+        public static string GetBackupHashFromDisk(string userName)
+        {
+            var dict = LoadAllBackupsFromDisk();
+            return dict.TryGetValue(userName, out var hash) ? hash : null;
+        }
+
+        /// <summary>
+        /// 还原成功后，从本地 JSON 文件中删除该用户的记录
+        /// </summary>
+        public static void DeleteBackupHashFromDisk(string userName)
         {
             try
             {
-                using var key = Registry.LocalMachine.OpenSubKey(@"SOFTWARE\Python\PythonCore");
-                if (key != null)
+                var dict = LoadAllBackupsFromDisk();
+                if (dict.Remove(userName))
                 {
-                    // 获取最新版本（通常是排序后的最后一个）
-                    var versions = key.GetSubKeyNames().OrderByDescending(v => v).ToList();
-                    foreach (var version in versions)
-                    {
-                        using var installPathKey = key.OpenSubKey($@"{version}\InstallPath");
-                        string path = installPathKey?.GetValue(null)?.ToString();
-                        if (!string.IsNullOrEmpty(path))
-                        {
-                            string exePath = Path.Combine(path, "python.exe");
-                            if (File.Exists(exePath)) return exePath;
-                        }
-                    }
+                    string json = JsonSerializer.Serialize(dict, new JsonSerializerOptions { WriteIndented = true });
+                    File.WriteAllText(GetBackupFilePath(), json);
+                    Log.Info($"[PassWord] 已将 {userName} 的哈希从本地备份文件中移除。");
                 }
             }
-            catch { /* 忽略 */ }
-            return null;
+            catch (Exception ex)
+            {
+                Log.Err($"[PassWord] 删除本地持久化哈希失败: {ex.Message}");
+            }
+        }
+
+        // 辅助方法：读取所有备份记录
+        private static Dictionary<string, string> LoadAllBackupsFromDisk()
+        {
+            string path = GetBackupFilePath();
+            if (!File.Exists(path)) return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            try
+            {
+                string json = File.ReadAllText(path);
+                return JsonSerializer.Deserialize<Dictionary<string, string>>(json)
+                       ?? new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            }
+            catch { return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); }
         }
     }
 }

@@ -12,6 +12,7 @@ using System.Linq;
 using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using static Qi; 
@@ -73,6 +74,10 @@ namespace QisToolkit3.Forms
 
             // System 权限备用方案启动
             checkBox_MinSudo.Checked = UseMinSudoDLL;
+
+            // 环境配置
+            comboBox_PythonPath.Text = PythonPath;
+            comboBox_SecretsDumpPath.Text = SecretsDumpPath;
 
             #endregion
 
@@ -334,6 +339,210 @@ namespace QisToolkit3.Forms
         {
             Clipboard.SetText("qidate001@gmail.com");
             MessageBox.Show("qidate001@gmail.com\n已复制至剪切板。", "邮箱");
+        }
+
+        private void button_AutoGetPythonPath_Click(object sender, EventArgs e)
+        {
+            string path = AutoDetectPythonPath();
+
+            if (string.IsNullOrWhiteSpace(path)) comboBox_PythonPath.Text = path;
+            else MessageBox.Show("没找到 python.exe 所在路径，请手动给出。", "齐的工具包3", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+
+        private void button_AutoGetSecretsDumpPath_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(comboBox_PythonPath.Text)) return;
+                
+            string path = Path.Combine(Path.GetDirectoryName(comboBox_PythonPath.Text), "Scripts", "secretsdump.py");
+            
+            if (System.IO.File.Exists(path)) comboBox_SecretsDumpPath.Text = path;
+            else MessageBox.Show("没找到 secretsdump.py 所在路径，请手动给出。", "齐的工具包3", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+
+        private void comboBox_PythonPath_TextChanged(object sender, EventArgs e)
+        {
+            PythonPath = comboBox_PythonPath.Text;
+        }
+
+        private void comboBox_SecretsDumpPath_TextChanged(object sender, EventArgs e)
+        {
+            SecretsDumpPath = comboBox_SecretsDumpPath.Text;
+        }
+
+        /// <summary>
+        /// 自动检测 Python 绝对路径，失败时返回 null。
+        /// </summary>
+        public string AutoDetectPythonPath()
+        {
+            // 方案 1：PATH 环境变量扫描
+            string path = FindPythonInPath();
+            if (!string.IsNullOrEmpty(path))
+                return path;
+
+            // 方案 2：py launcher (-0p)
+            path = FindPythonViaPyLauncher();
+            if (!string.IsNullOrEmpty(path))
+                return path;
+
+            // 方案 3：注册表兜底
+            path = FindPythonInRegistry();
+            return path;
+        }
+
+        private static string FindPythonInPath()
+        {
+            string pathEnv = Environment.GetEnvironmentVariable("PATH");
+            if (string.IsNullOrEmpty(pathEnv))
+                return null;
+
+            foreach (string dir in pathEnv.Split(';', StringSplitOptions.RemoveEmptyEntries))
+            {
+                try
+                {
+                    string candidate = Path.Combine(dir.Trim(), "python.exe");
+                    if (System.IO.File.Exists(candidate))
+                        return Path.GetFullPath(candidate); // 规范化绝对路径
+                }
+                catch
+                {
+                    // 忽略非法路径条目
+                }
+            }
+            return null;
+        }
+
+        private static string FindPythonViaPyLauncher()
+        {
+            string pyExe = GetPyLauncherPath();
+            if (string.IsNullOrEmpty(pyExe) || !System.IO.File.Exists(pyExe))
+                return null;
+
+            var startInfo = new ProcessStartInfo
+            {
+                FileName = pyExe,
+                Arguments = "-0p",
+                UseShellExecute = false,
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+                CreateNoWindow = true
+            };
+
+            try
+            {
+                using var process = Process.Start(startInfo);
+                if (process == null) return null;
+
+                string output = process.StandardOutput.ReadToEnd();
+                process.WaitForExit();
+
+                return ParsePyLauncherOutput(output);
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+        private static string GetPyLauncherPath()
+        {
+            // py.exe 的注册表位置：HKCU\Software\Python\PyLauncher
+            using var key = Registry.CurrentUser.OpenSubKey(@"Software\Python\PyLauncher");
+            string installDir = key?.GetValue("InstallDir")?.ToString();
+            if (string.IsNullOrEmpty(installDir)) return null;
+
+            string candidate = Path.Combine(installDir, "py.exe");
+            return System.IO.File.Exists(candidate) ? candidate : null;
+        }
+
+        private static string ParsePyLauncherOutput(string output)
+        {
+            if (string.IsNullOrEmpty(output)) return null;
+
+            // 示例输出行：
+            //  -V:3.12 *        C:\Users\...\Python312\python.exe
+            //  -V:3.10          C:\Users\...\Python310\python.exe
+            var lines = output.Split(
+                new[] { '\r', '\n' },
+                StringSplitOptions.RemoveEmptyEntries);
+
+            string bestPath = null;
+            Version bestVersion = null;
+
+            foreach (string line in lines)
+            {
+                // 提取版本号：匹配 "-V:3.12" 中的 "3.12"
+                var versionMatch = Regex.Match(line, @"-V:(\d+\.\d+)");
+                if (!versionMatch.Success) continue;
+
+                if (!System.Version.TryParse(versionMatch.Groups[1].Value, out var version))
+                    continue;
+
+                // 提取路径：取第一个存在的 .exe 文件路径
+                string path = Regex.Match(line, @"[A-Z]:\\.+?\.exe")
+                                  .Value.Trim();
+                if (string.IsNullOrEmpty(path) || !System.IO.File.Exists(path))
+                    continue;
+
+                // 选择版本最高的那个
+                if (bestVersion == null || version > bestVersion)
+                {
+                    bestVersion = version;
+                    bestPath = path;
+                }
+            }
+            return bestPath;
+        }
+
+        private static string FindPythonInRegistry()
+        {
+            var roots = new (RegistryKey Root, string SubPath)[]
+            {
+                (Registry.LocalMachine, @"SOFTWARE\Python\PythonCore"),
+                (Registry.CurrentUser,  @"SOFTWARE\Python\PythonCore"),
+                (Registry.LocalMachine, @"SOFTWARE\Wow6432Node\Python\PythonCore")
+            };
+
+            string bestPath = null;
+            Version bestVersion = null;
+
+            foreach (var (root, subPath) in roots)
+            {
+                try
+                {
+                    using var coreKey = root.OpenSubKey(subPath);
+                    if (coreKey == null) continue;
+
+                    foreach (string versionName in coreKey.GetSubKeyNames())
+                    {
+                        if (!System.Version.TryParse(versionName, out var version))
+                            continue;
+
+                        using var installKey = coreKey.OpenSubKey(
+                            $@"{versionName}\InstallPath");
+                        if (installKey == null) continue;
+
+                        string exePath = installKey.GetValue("ExecutablePath")?.ToString();
+                        string fallbackDir = installKey.GetValue(null)?.ToString(); // 默认值
+
+                        string candidate = !string.IsNullOrEmpty(exePath) && System.IO.File.Exists(exePath)
+                            ? exePath
+                            : Path.Combine(fallbackDir ?? "", "python.exe");
+
+                        if (!System.IO.File.Exists(candidate)) continue;
+
+                        if (bestVersion == null || version > bestVersion)
+                        {
+                            bestVersion = version;
+                            bestPath = Path.GetFullPath(candidate);
+                        }
+                    }
+                }
+                catch
+                {
+                    // 忽略权限不足或键结构异常的注册表项
+                }
+            }
+            return bestPath;
         }
     }
 }
